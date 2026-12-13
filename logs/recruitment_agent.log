@@ -1,0 +1,1055 @@
+2026-12-07 15:59:01,513 - recruitment_agent - INFO - Starting Recruitment Lead Generation System
+2026-12-07 15:59:01,516 - recruitment_agent - INFO - Settings loaded successfully
+2026-12-07 15:59:01,517 - recruitment_agent - INFO - Project root: C:\Users\SRIKANTHA\Desktop\recruitment_agent
+2026-12-07 15:59:01,517 - recruitment_agent - INFO - Data directory: C:\Users\SRIKANTHA\Desktop\recruitment_agent\data
+2026-12-07 15:59:01,518 - recruitment_agent - INFO - Logs directory: C:\Users\SRIKANTHA\Desktop\recruitment_agent\logs
+2026-12-07 15:59:01,531 - recruitment_agent - INFO - Required directories created/verified
+2026-12-07 15:59:01,542 - recruitment_agent - WARNING - APIFY_API_TOKEN not set - Apify actors will not work
+2026-12-07 15:59:01,542 - recruitment_agent - WARNING - MINDCASE_API_KEY not set - Mindcase APIs will not work
+2026-12-07 15:59:01,543 - recruitment_agent - WARNING - GOOGLE_SHEETS_SPREADSHEET_ID not set - Google Sheets export will not work
+2026-12-07 15:59:01,543 - recruitment_agent - INFO - Application startup complete
+2026-12-07 15:59:01,544 - recruitment_agent - INFO - Ready to run pipelines (to be implemented in Phase 9)
+2026-12-07 17:28:15,928 - recruitment_agent - INFO - Starting Recruitment Lead Generation System
+2026-12-07 17:28:15,929 - recruitment_agent - INFO - Settings loaded successfully
+2026-12-07 17:28:15,929 - recruitment_agent - INFO - Project root: C:\Users\SRIKANTHA\Desktop\recruitment_agent
+2026-12-07 17:28:15,930 - recruitment_agent - INFO - Data directory: C:\Users\SRIKANTHA\Desktop\recruitment_agent\data
+2026-12-07 17:28:15,930 - recruitment_agent - INFO - Logs directory: C:\Users\SRIKANTHA\Desktop\recruitment_agent\logs
+2026-12-07 17:28:15,933 - recruitment_agent - INFO - Required directories created/verified
+2026-12-07 17:28:15,938 - recruitment_agent - WARNING - Mindcase API key not set - skipping Mindcase client initialization
+2026-12-07 17:28:15,944 - recruitment_agent - WARNING - Apify API token not set - skipping Apify client initialization
+2026-12-07 17:28:15,949 - recruitment_agent - WARNING - Google Sheets configuration not set
+2026-12-07 17:28:15,949 - recruitment_agent - WARNING - No provider clients configured - check API keys in .env
+2026-12-07 17:28:15,950 - recruitment_agent - INFO - Application startup complete
+2026-12-07 17:28:15,950 - recruitment_agent - INFO - Ready to run pipelines (to be implemented in Phase 9)
+2026-12-07 17:28:39,543 - recruitment_agent - INFO - Testing client initialization
+2026-12-07 17:28:39,543 - recruitment_agent - INFO - Mindcase client initialized successfully
+2026-12-07 17:28:39,544 - recruitment_agent - INFO - Apify client initialized successfully
+2026-12-07 17:28:39,544 - recruitment_agent - INFO - Dependency container is configured
+2026-12-07 17:28:39,544 - recruitment_agent - INFO - Mindcase client: True
+2026-12-07 17:28:39,545 - recruitment_agent - INFO - Apify client: True
+2026-12-08 15:40:37,335 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-08 15:40:37,336 - recruitment_agent - ERROR - Failed to create Apify client: Apify API token is required
+2026-12-08 15:40:49,119 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-08 15:40:49,120 - recruitment_agent - ERROR - Failed to create Apify client: Apify API token is required
+2026-12-08 15:41:35,616 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-08 15:41:35,618 - recruitment_agent - INFO - Apify client created successfully
+2026-12-08 15:41:36,930 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-08 15:41:36,931 - recruitment_agent - WARNING - Failed to create Google Sheets client: Google credentials path is required
+2026-12-08 15:41:36,932 - recruitment_agent - INFO - Application startup complete
+2026-12-08 15:44:19,024 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-08 15:44:19,025 - recruitment_agent - INFO - Apify client created successfully
+2026-12-08 15:44:21,256 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-08 15:44:21,257 - recruitment_agent - WARNING - Failed to create Google Sheets client: Google credentials path is required
+2026-12-08 15:44:21,257 - recruitment_agent - INFO - Application startup complete
+2026-12-08 15:45:44,829 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-08 15:45:44,830 - recruitment_agent - INFO - Apify client created successfully
+2026-12-08 15:45:46,416 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-08 15:45:46,421 - recruitment_agent - WARNING - Failed to create Google Sheets client: Google credentials path is required
+2026-12-08 15:45:46,422 - recruitment_agent - INFO - Application startup complete
+2026-12-08 15:47:13,841 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-08 15:47:13,842 - recruitment_agent - INFO - Apify client created successfully
+2026-12-08 15:47:15,527 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-08 15:47:15,529 - recruitment_agent - WARNING - Failed to create Google Sheets client: Google credentials path is required
+2026-12-08 15:47:15,530 - recruitment_agent - INFO - Application startup complete
+2026-12-08 15:56:03,984 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-08 15:56:03,984 - recruitment_agent - INFO - Apify client created successfully
+2026-12-08 15:56:05,387 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-08 15:56:05,387 - recruitment_agent - WARNING - Failed to create Google Sheets client: Google credentials path is required
+2026-12-08 15:56:05,387 - recruitment_agent - INFO - Application startup complete
+2026-12-08 16:04:28,453 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-08 16:04:28,454 - recruitment_agent - INFO - Apify client created successfully
+2026-12-08 16:04:30,724 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-08 16:04:30,727 - recruitment_agent - WARNING - Failed to create Google Sheets client: Google credentials path is required
+2026-12-08 16:04:30,729 - recruitment_agent - INFO - Application startup complete
+2026-12-09 11:21:22,889 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 11:21:22,890 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 11:21:24,252 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 11:21:24,253 - recruitment_agent - WARNING - Failed to create Google Sheets client: Google credentials path is required
+2026-12-09 11:21:24,254 - recruitment_agent - INFO - Application startup complete
+2026-12-09 11:25:06,574 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 11:25:06,575 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 11:25:07,804 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 11:25:07,805 - recruitment_agent - WARNING - Failed to create Google Sheets client: Google credentials path is required
+2026-12-09 11:25:07,805 - recruitment_agent - INFO - Application startup complete
+2026-12-09 11:47:54,624 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 11:47:54,625 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 11:47:56,535 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 11:47:56,535 - recruitment_agent - WARNING - Failed to create Google Sheets client: Google Sheets client not implemented
+2026-12-09 11:47:56,536 - recruitment_agent - INFO - Application startup complete
+2026-12-09 11:49:06,634 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 11:49:06,635 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 11:49:07,952 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 11:49:07,952 - recruitment_agent - INFO - Application startup complete
+2026-12-09 12:03:30,360 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 12:03:30,365 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 12:03:32,782 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 12:03:32,782 - recruitment_agent - INFO - Application startup complete
+2026-12-09 12:05:38,853 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 12:05:38,854 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 12:05:40,653 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 12:05:40,653 - recruitment_agent - INFO - Application startup complete
+2026-12-09 12:31:10,676 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 12:31:10,676 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 12:31:11,401 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 12:31:11,401 - recruitment_agent - INFO - Application startup complete
+2026-12-09 12:42:23,955 - recruitment_agent - INFO - Shutting down application
+2026-12-09 12:42:35,967 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 12:42:35,969 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 12:42:37,329 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 12:42:37,330 - recruitment_agent - INFO - Application startup complete
+2026-12-09 14:21:28,557 - recruitment_agent - INFO - Shutting down application
+2026-12-09 14:21:34,836 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 14:21:34,836 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 14:21:35,852 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 14:21:35,853 - recruitment_agent - INFO - Application startup complete
+2026-12-09 14:21:35,955 - recruitment_agent - INFO - Shutting down application
+2026-12-09 14:21:40,414 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 14:21:40,414 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 14:21:40,878 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 14:21:40,878 - recruitment_agent - INFO - Application startup complete
+2026-12-09 16:43:05,825 - recruitment_agent - INFO - Shutting down application
+2026-12-09 16:43:14,908 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 16:43:14,911 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 16:43:16,643 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 16:43:16,651 - recruitment_agent - INFO - Application startup complete
+2026-12-09 16:43:16,801 - recruitment_agent - INFO - Shutting down application
+2026-12-09 16:43:22,910 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 16:43:22,914 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 16:43:24,287 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 16:43:24,287 - recruitment_agent - INFO - Application startup complete
+2026-12-09 16:43:24,390 - recruitment_agent - INFO - Shutting down application
+2026-12-09 16:43:31,612 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 16:43:31,612 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 16:43:32,738 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 16:43:32,738 - recruitment_agent - INFO - Application startup complete
+2026-12-09 16:43:37,970 - recruitment_agent - INFO - Shutting down application
+2026-12-09 16:43:43,269 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 16:43:43,272 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 16:43:44,478 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 16:43:44,484 - recruitment_agent - INFO - Application startup complete
+2026-12-09 16:43:47,804 - recruitment_agent - INFO - Shutting down application
+2026-12-09 16:43:53,213 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 16:43:53,222 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 16:43:53,932 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 16:43:53,932 - recruitment_agent - INFO - Application startup complete
+2026-12-09 17:45:36,930 - recruitment_agent - INFO - Shutting down application
+2026-12-09 17:45:42,592 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 17:45:42,593 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 17:45:43,290 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 17:45:43,291 - recruitment_agent - INFO - Application startup complete
+2026-12-09 17:59:50,265 - recruitment_agent - INFO - Shutting down application
+2026-12-09 17:59:59,782 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 17:59:59,783 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 18:00:03,049 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 18:00:03,427 - recruitment_agent - INFO - Application startup complete
+2026-12-09 18:00:04,525 - recruitment_agent - INFO - Shutting down application
+2026-12-09 18:00:28,351 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 18:00:28,365 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 18:00:30,156 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 18:00:30,165 - recruitment_agent - INFO - Application startup complete
+2026-12-09 18:00:30,276 - recruitment_agent - INFO - Shutting down application
+2026-12-09 18:00:44,978 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 18:00:44,982 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 18:00:48,286 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 18:00:48,290 - recruitment_agent - INFO - Application startup complete
+2026-12-09 18:00:48,475 - recruitment_agent - INFO - Shutting down application
+2026-12-09 18:00:57,539 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 18:00:57,544 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 18:00:59,757 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 18:00:59,759 - recruitment_agent - INFO - Application startup complete
+2026-12-09 18:00:59,863 - recruitment_agent - INFO - Shutting down application
+2026-12-09 18:01:07,496 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 18:01:07,506 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 18:01:09,040 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 18:01:09,041 - recruitment_agent - INFO - Application startup complete
+2026-12-09 18:01:09,144 - recruitment_agent - INFO - Shutting down application
+2026-12-09 18:01:17,511 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 18:01:17,516 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 18:01:18,977 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 18:01:18,978 - recruitment_agent - INFO - Application startup complete
+2026-12-09 18:01:19,081 - recruitment_agent - INFO - Shutting down application
+2026-12-09 18:01:24,955 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 18:01:24,956 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 18:01:26,012 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 18:01:26,013 - recruitment_agent - INFO - Application startup complete
+2026-12-09 18:01:26,124 - recruitment_agent - INFO - Shutting down application
+2026-12-09 18:01:31,470 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 18:01:31,475 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 18:01:32,372 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 18:01:32,372 - recruitment_agent - INFO - Application startup complete
+2026-12-09 18:01:32,474 - recruitment_agent - INFO - Shutting down application
+2026-12-09 18:01:36,966 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 18:01:36,968 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 18:01:37,827 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 18:01:37,828 - recruitment_agent - INFO - Application startup complete
+2026-12-09 18:03:07,696 - recruitment_agent - INFO - Shutting down application
+2026-12-09 18:03:14,839 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 18:03:14,841 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 18:03:16,059 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 18:03:16,060 - recruitment_agent - INFO - Application startup complete
+2026-12-09 18:15:04,783 - recruitment_agent - INFO - Shutting down application
+2026-12-09 18:19:48,359 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 18:19:48,360 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 18:19:50,110 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 18:19:50,111 - recruitment_agent - INFO - Application startup complete
+2026-12-09 18:47:52,640 - recruitment_agent - INFO - Shutting down application
+2026-12-09 18:47:59,747 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 18:47:59,748 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 18:48:00,560 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 18:48:00,561 - recruitment_agent - INFO - Application startup complete
+2026-12-09 18:48:01,169 - recruitment_agent - INFO - Shutting down application
+2026-12-09 18:48:05,710 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 18:48:05,711 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 18:48:06,476 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 18:48:06,477 - recruitment_agent - INFO - Application startup complete
+2026-12-09 18:48:10,100 - recruitment_agent - INFO - Shutting down application
+2026-12-09 18:48:14,595 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 18:48:14,596 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 18:48:15,252 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 18:48:15,253 - recruitment_agent - INFO - Application startup complete
+2026-12-09 18:48:19,979 - recruitment_agent - INFO - Shutting down application
+2026-12-09 18:48:24,542 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 18:48:24,543 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 18:48:25,437 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 18:48:25,439 - recruitment_agent - INFO - Application startup complete
+2026-12-09 19:45:27,053 - recruitment_agent - INFO - Shutting down application
+2026-12-09 19:45:34,271 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 19:45:34,273 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 19:45:35,681 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 19:45:35,684 - recruitment_agent - INFO - Application startup complete
+2026-12-09 22:01:00,275 - recruitment_agent - INFO - Shutting down application
+2026-12-09 22:01:07,538 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 22:01:07,542 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 22:01:08,711 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 22:01:08,711 - recruitment_agent - INFO - Application startup complete
+2026-12-09 22:03:18,949 - recruitment_agent - INFO - Shutting down application
+2026-12-09 22:03:26,572 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-09 22:03:26,572 - recruitment_agent - INFO - Apify client created successfully
+2026-12-09 22:03:27,549 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-09 22:03:27,550 - recruitment_agent - INFO - Application startup complete
+2026-12-09 22:19:58,752 - recruitment_agent - INFO - Shutting down application
+2026-12-10 15:05:55,206 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-10 15:05:55,207 - recruitment_agent - INFO - Apify client created successfully
+2026-12-10 15:05:56,726 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-10 15:05:56,726 - recruitment_agent - INFO - Application startup complete
+2026-12-10 17:04:37,658 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-10 17:04:37,659 - recruitment_agent - INFO - Apify client created successfully
+2026-12-10 17:04:38,135 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-10 17:04:38,136 - recruitment_agent - INFO - Application startup complete
+2026-12-10 17:59:51,138 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-10 17:59:51,138 - recruitment_agent - INFO - Apify client created successfully
+2026-12-10 17:59:51,696 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-10 17:59:51,696 - recruitment_agent - INFO - Application startup complete
+2026-12-10 17:59:51,700 - recruitment_agent - INFO - Shutting down application
+2026-12-10 17:59:51,758 - recruitment_agent - INFO - Mindcase client closed
+2026-12-10 17:59:51,758 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 08:20:31,638 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 08:20:31,639 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 08:20:32,611 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 08:20:32,611 - recruitment_agent - INFO - Application startup complete
+2026-12-11 08:29:17,013 - recruitment_agent - INFO - Shutting down application
+2026-12-11 08:29:17,024 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 08:29:17,026 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 08:29:27,221 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 08:29:27,222 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 08:29:28,309 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 08:29:28,309 - recruitment_agent - INFO - Application startup complete
+2026-12-11 08:29:28,412 - recruitment_agent - INFO - Shutting down application
+2026-12-11 08:29:28,427 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 08:29:28,428 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 08:29:32,609 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 08:29:32,610 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 08:29:33,403 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 08:29:33,404 - recruitment_agent - INFO - Application startup complete
+2026-12-11 08:32:05,272 - recruitment_agent - INFO - Shutting down application
+2026-12-11 08:32:05,273 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 08:32:05,273 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 08:39:08,746 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 08:39:09,222 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 08:39:09,223 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 08:39:10,180 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 08:39:10,180 - recruitment_agent - INFO - Application startup complete
+2026-12-11 08:39:10,283 - recruitment_agent - INFO - Shutting down application
+2026-12-11 08:39:10,297 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 08:39:10,299 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 08:39:15,648 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 08:39:15,806 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 08:39:15,807 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 08:39:16,881 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 08:39:16,881 - recruitment_agent - INFO - Application startup complete
+2026-12-11 08:39:16,990 - recruitment_agent - INFO - Shutting down application
+2026-12-11 08:39:17,004 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 08:39:17,006 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 08:39:21,554 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 08:39:21,734 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 08:39:21,734 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 08:39:22,543 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 08:39:22,544 - recruitment_agent - INFO - Application startup complete
+2026-12-11 08:51:06,476 - recruitment_agent - INFO - Shutting down application
+2026-12-11 08:51:06,480 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 08:51:06,483 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 08:51:27,232 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 08:51:27,787 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 08:51:27,903 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 08:51:30,441 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 08:51:30,446 - recruitment_agent - INFO - Application startup complete
+2026-12-11 08:51:33,465 - recruitment_agent - INFO - Shutting down application
+2026-12-11 08:51:33,500 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 08:51:33,601 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 08:51:48,911 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 08:51:49,131 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 08:51:49,135 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 08:51:50,628 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 08:51:50,640 - recruitment_agent - INFO - Application startup complete
+2026-12-11 09:00:53,511 - recruitment_agent - INFO - Shutting down application
+2026-12-11 09:00:53,523 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 09:00:53,523 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 09:00:57,117 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 09:00:57,225 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 09:00:57,226 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 09:00:58,073 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 09:00:58,074 - recruitment_agent - INFO - Application startup complete
+2026-12-11 09:39:26,920 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 09:39:27,049 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 09:39:27,050 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 09:39:28,089 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 09:39:28,090 - recruitment_agent - INFO - Application startup complete
+2026-12-11 16:37:57,354 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 16:37:58,957 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 16:37:58,965 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 16:37:59,920 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 16:37:59,921 - recruitment_agent - INFO - Application startup complete
+2026-12-11 17:41:35,184 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 17:41:35,818 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 17:41:35,818 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 17:41:36,642 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 17:41:36,643 - recruitment_agent - INFO - Application startup complete
+2026-12-11 17:47:30,556 - recruitment_agent - INFO - Shutting down application
+2026-12-11 17:47:30,557 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 17:47:30,557 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 18:01:13,465 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 18:01:13,652 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 18:01:13,653 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 18:01:14,639 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 18:01:14,639 - recruitment_agent - INFO - Application startup complete
+2026-12-11 18:04:01,623 - recruitment_agent - INFO - Shutting down application
+2026-12-11 18:04:01,693 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 18:04:01,742 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 18:04:23,620 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 18:04:23,982 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 18:04:24,010 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 18:04:28,083 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 18:04:28,083 - recruitment_agent - INFO - Application startup complete
+2026-12-11 18:04:28,186 - recruitment_agent - INFO - Shutting down application
+2026-12-11 18:04:28,216 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 18:04:28,218 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 18:04:39,139 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 18:04:39,286 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 18:04:39,288 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 18:04:40,328 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 18:04:40,329 - recruitment_agent - INFO - Application startup complete
+2026-12-11 18:06:26,621 - recruitment_agent - INFO - Shutting down application
+2026-12-11 18:06:26,657 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 18:06:26,811 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 18:06:49,506 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 18:06:49,984 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 18:06:50,000 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 18:06:52,570 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 18:06:52,572 - recruitment_agent - INFO - Application startup complete
+2026-12-11 18:06:52,756 - recruitment_agent - INFO - Shutting down application
+2026-12-11 18:06:52,774 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 18:06:52,787 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 18:07:12,428 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 18:07:12,665 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 18:07:12,677 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 18:07:15,213 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 18:07:15,231 - recruitment_agent - INFO - Application startup complete
+2026-12-11 18:07:18,327 - recruitment_agent - INFO - Shutting down application
+2026-12-11 18:07:18,531 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 18:07:18,659 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 18:07:34,188 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 18:07:34,331 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 18:07:34,331 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 18:07:35,256 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 18:07:35,257 - recruitment_agent - INFO - Application startup complete
+2026-12-11 18:21:35,044 - recruitment_agent - INFO - Shutting down application
+2026-12-11 18:21:35,065 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 18:21:35,114 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 18:21:47,142 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 18:21:48,016 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 18:21:48,026 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 18:21:49,971 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 18:21:50,043 - recruitment_agent - INFO - Application startup complete
+2026-12-11 18:21:50,257 - recruitment_agent - INFO - Shutting down application
+2026-12-11 18:21:50,272 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 18:21:50,276 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 18:22:01,470 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 18:22:01,749 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 18:22:01,755 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 18:22:04,382 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 18:22:04,384 - recruitment_agent - INFO - Application startup complete
+2026-12-11 18:23:46,094 - recruitment_agent - INFO - Shutting down application
+2026-12-11 18:23:46,429 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 18:23:46,620 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 18:24:05,248 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 18:24:05,702 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 18:24:05,706 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 18:24:09,085 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 18:24:09,101 - recruitment_agent - INFO - Application startup complete
+2026-12-11 18:24:24,728 - recruitment_agent - INFO - Shutting down application
+2026-12-11 18:24:24,740 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 18:24:24,874 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 18:24:36,125 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 18:24:36,373 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 18:24:36,374 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 18:24:38,503 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 18:24:38,504 - recruitment_agent - INFO - Application startup complete
+2026-12-11 18:26:12,587 - recruitment_agent - INFO - Shutting down application
+2026-12-11 18:26:12,600 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 18:26:12,604 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 18:26:33,170 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 18:26:34,289 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 18:26:34,334 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 18:26:39,271 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 18:26:39,275 - recruitment_agent - INFO - Application startup complete
+2026-12-11 18:26:45,933 - recruitment_agent - INFO - Shutting down application
+2026-12-11 18:26:45,951 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 18:26:45,965 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 18:27:04,107 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 18:27:04,244 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 18:27:04,245 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 18:27:05,196 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 18:27:05,197 - recruitment_agent - INFO - Application startup complete
+2026-12-11 18:36:49,328 - recruitment_agent - INFO - Shutting down application
+2026-12-11 18:36:49,329 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 18:36:49,340 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 18:36:59,796 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 18:36:59,938 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 18:36:59,938 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 18:37:01,342 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 18:37:01,342 - recruitment_agent - INFO - Application startup complete
+2026-12-11 18:37:16,096 - recruitment_agent - INFO - Shutting down application
+2026-12-11 18:37:16,110 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 18:37:16,117 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 18:37:30,615 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 18:37:30,782 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 18:37:30,783 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 18:37:31,811 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 18:37:31,811 - recruitment_agent - INFO - Application startup complete
+2026-12-11 18:38:10,415 - recruitment_agent - INFO - Shutting down application
+2026-12-11 18:38:10,570 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 18:38:10,620 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 18:38:19,683 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 18:38:19,896 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 18:38:19,898 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 18:38:21,949 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 18:38:21,949 - recruitment_agent - INFO - Application startup complete
+2026-12-11 18:40:46,694 - recruitment_agent - INFO - Shutting down application
+2026-12-11 18:40:46,704 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 18:40:46,705 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 18:40:49,714 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 18:40:49,886 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 18:40:49,886 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 18:40:50,655 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 18:40:50,655 - recruitment_agent - INFO - Application startup complete
+2026-12-11 18:48:45,192 - recruitment_agent - INFO - Shutting down application
+2026-12-11 18:48:45,248 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 18:48:45,249 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 18:48:51,933 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 18:48:52,132 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 18:48:52,136 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 18:48:53,829 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 18:48:53,834 - recruitment_agent - INFO - Application startup complete
+2026-12-11 18:48:55,067 - recruitment_agent - INFO - Shutting down application
+2026-12-11 18:48:55,110 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 18:48:55,119 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 18:49:01,754 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 18:49:02,017 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 18:49:02,018 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 18:49:03,549 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 18:49:03,549 - recruitment_agent - INFO - Application startup complete
+2026-12-11 18:49:06,996 - recruitment_agent - INFO - Shutting down application
+2026-12-11 18:49:07,010 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 18:49:07,017 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 18:49:13,881 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 18:49:14,015 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 18:49:14,016 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 18:49:14,815 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 18:49:14,816 - recruitment_agent - INFO - Application startup complete
+2026-12-11 20:54:39,158 - recruitment_agent - INFO - Shutting down application
+2026-12-11 20:54:39,389 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 20:54:39,391 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 20:59:34,829 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 20:59:34,966 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 20:59:34,966 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 20:59:35,963 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 20:59:35,964 - recruitment_agent - INFO - Application startup complete
+2026-12-11 21:16:14,140 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 21:16:14,183 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 21:16:14,183 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 21:16:14,832 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 21:16:14,832 - recruitment_agent - INFO - Application startup complete
+2026-12-11 21:16:14,840 - recruitment_agent - INFO - Shutting down application
+2026-12-11 21:16:14,850 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 21:16:14,851 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 21:22:15,304 - recruitment_agent - INFO - Shutting down application
+2026-12-11 21:22:15,320 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 21:22:15,321 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 21:22:21,785 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 21:22:21,802 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 21:22:21,803 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 21:22:22,715 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 21:22:22,716 - recruitment_agent - INFO - Application startup complete
+2026-12-11 21:22:37,133 - recruitment_agent - INFO - Shutting down application
+2026-12-11 21:22:37,577 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 21:22:37,636 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 21:22:48,846 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 21:22:48,868 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 21:22:48,878 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 21:22:51,548 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 21:22:51,549 - recruitment_agent - INFO - Application startup complete
+2026-12-11 21:22:51,651 - recruitment_agent - INFO - Shutting down application
+2026-12-11 21:22:51,666 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 21:22:51,667 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 21:22:58,287 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 21:22:58,320 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 21:22:58,321 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 21:22:59,225 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 21:22:59,225 - recruitment_agent - INFO - Application startup complete
+2026-12-11 21:23:04,762 - recruitment_agent - INFO - Shutting down application
+2026-12-11 21:23:04,774 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 21:23:04,775 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 21:23:08,927 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 21:23:08,943 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 21:23:08,943 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 21:23:09,774 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 21:23:09,774 - recruitment_agent - INFO - Application startup complete
+2026-12-11 21:23:58,543 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 21:23:58,559 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 21:23:58,560 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 21:23:59,507 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 21:23:59,507 - recruitment_agent - INFO - Application startup complete
+2026-12-11 21:24:25,382 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 21:24:25,397 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 21:24:25,397 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 21:24:26,202 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 21:24:26,202 - recruitment_agent - INFO - Application startup complete
+2026-12-11 21:24:26,263 - recruitment_agent - INFO - Shutting down application
+2026-12-11 21:24:26,263 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 21:24:26,263 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 22:06:00,950 - recruitment_agent - INFO - Shutting down application
+2026-12-11 22:06:00,954 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 22:06:01,066 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 22:06:06,391 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:06:06,408 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:06:06,408 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:06:07,257 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:06:07,257 - recruitment_agent - INFO - Application startup complete
+2026-12-11 22:06:24,901 - recruitment_agent - INFO - Shutting down application
+2026-12-11 22:06:24,919 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 22:06:24,927 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 22:06:28,227 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:06:28,245 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:06:28,245 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:06:28,896 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:06:28,896 - recruitment_agent - INFO - Application startup complete
+2026-12-11 22:06:43,309 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:06:43,338 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:06:43,338 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:06:43,990 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:06:43,990 - recruitment_agent - INFO - Application startup complete
+2026-12-11 22:06:57,276 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:06:57,299 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:06:57,300 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:06:57,980 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:06:57,981 - recruitment_agent - INFO - Application startup complete
+2026-12-11 22:07:59,566 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:07:59,581 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:07:59,581 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:08:00,240 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:08:00,240 - recruitment_agent - INFO - Application startup complete
+2026-12-11 22:08:18,628 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:08:18,641 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:08:18,641 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:08:19,214 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:08:19,214 - recruitment_agent - INFO - Application startup complete
+2026-12-11 22:08:32,360 - recruitment_agent - INFO - Shutting down application
+2026-12-11 22:08:32,373 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 22:08:32,385 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 22:08:37,596 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:08:37,627 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:08:37,628 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:08:38,407 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:08:38,407 - recruitment_agent - INFO - Application startup complete
+2026-12-11 22:08:45,325 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:08:45,339 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:08:45,340 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:08:45,961 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:08:45,964 - recruitment_agent - INFO - Application startup complete
+2026-12-11 22:08:56,258 - recruitment_agent - INFO - Shutting down application
+2026-12-11 22:08:56,269 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 22:08:56,350 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 22:09:01,086 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:09:01,104 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:09:01,104 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:09:01,739 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:09:01,740 - recruitment_agent - INFO - Application startup complete
+2026-12-11 22:09:22,799 - recruitment_agent - INFO - Shutting down application
+2026-12-11 22:09:22,811 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 22:09:22,811 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 22:09:26,415 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:09:26,439 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:09:26,440 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:09:27,070 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:09:27,071 - recruitment_agent - INFO - Application startup complete
+2026-12-11 22:09:32,461 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:09:32,476 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:09:32,477 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:09:33,226 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:09:33,226 - recruitment_agent - INFO - Application startup complete
+2026-12-11 22:09:41,614 - recruitment_agent - INFO - Shutting down application
+2026-12-11 22:09:41,624 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 22:09:41,635 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 22:09:46,549 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:09:46,558 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:09:46,559 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:09:47,205 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:09:47,205 - recruitment_agent - INFO - Application startup complete
+2026-12-11 22:09:53,568 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:09:53,583 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:09:53,583 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:09:54,434 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:09:54,434 - recruitment_agent - INFO - Application startup complete
+2026-12-11 22:09:54,720 - recruitment_agent - INFO - Shutting down application
+2026-12-11 22:09:54,720 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 22:09:54,720 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 22:10:08,552 - recruitment_agent - INFO - Shutting down application
+2026-12-11 22:10:08,584 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 22:10:08,586 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 22:10:13,506 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:10:13,523 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:10:13,523 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:10:14,470 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:10:14,471 - recruitment_agent - INFO - Application startup complete
+2026-12-11 22:10:21,523 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:10:21,538 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:10:21,538 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:10:22,190 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:10:22,190 - recruitment_agent - INFO - Application startup complete
+2026-12-11 22:10:22,428 - recruitment_agent - INFO - Shutting down application
+2026-12-11 22:10:22,429 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 22:10:22,429 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 22:12:04,699 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:12:04,713 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:12:04,713 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:12:05,281 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:12:05,281 - recruitment_agent - INFO - Application startup complete
+2026-12-11 22:13:52,570 - recruitment_agent - INFO - Shutting down application
+2026-12-11 22:13:52,598 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 22:13:52,605 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 22:13:57,280 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:13:57,290 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:13:57,304 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:13:57,304 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:13:57,314 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:13:57,314 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:13:58,303 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:13:58,304 - recruitment_agent - INFO - Application startup complete
+2026-12-11 22:13:58,330 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:13:58,336 - recruitment_agent - INFO - Application startup complete
+2026-12-11 22:14:52,259 - recruitment_agent - INFO - Shutting down application
+2026-12-11 22:14:52,260 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 22:14:52,260 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 22:19:22,775 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:19:22,792 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:19:22,793 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:19:23,385 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:19:23,385 - recruitment_agent - INFO - Application startup complete
+2026-12-11 22:22:07,544 - recruitment_agent - INFO - Shutting down application
+2026-12-11 22:22:07,544 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 22:22:07,545 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 22:25:54,980 - recruitment_agent - INFO - Shutting down application
+2026-12-11 22:25:54,980 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 22:25:54,980 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 22:27:48,979 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:27:49,007 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:27:49,011 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:27:49,710 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:27:49,710 - recruitment_agent - INFO - Application startup complete
+2026-12-11 22:29:02,957 - recruitment_agent - INFO - Shutting down application
+2026-12-11 22:29:02,977 - recruitment_agent - INFO - Mindcase client closed
+2026-12-11 22:29:02,989 - recruitment_agent - INFO - Application shutdown complete
+2026-12-11 22:29:09,061 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-11 22:29:09,091 - recruitment_agent - INFO - Database tables created successfully
+2026-12-11 22:29:09,091 - recruitment_agent - INFO - Apify client created successfully
+2026-12-11 22:29:10,177 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-11 22:29:10,177 - recruitment_agent - INFO - Application startup complete
+2026-12-12 10:12:17,183 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 10:12:17,374 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 10:12:17,387 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 10:12:23,846 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 10:12:23,850 - recruitment_agent - INFO - Application startup complete
+2026-12-12 10:19:57,581 - recruitment_agent - INFO - Shutting down application
+2026-12-12 10:19:58,353 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 10:19:58,576 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 10:20:20,052 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 10:20:20,501 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 10:20:20,532 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 10:20:22,901 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 10:20:22,907 - recruitment_agent - INFO - Application startup complete
+2026-12-12 10:23:05,201 - recruitment_agent - INFO - Shutting down application
+2026-12-12 10:23:05,232 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 10:23:05,259 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 10:23:05,268 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 10:23:23,205 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 10:23:23,779 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 10:23:23,877 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 10:23:27,535 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 10:23:27,538 - recruitment_agent - INFO - Application startup complete
+2026-12-12 10:24:53,951 - recruitment_agent - INFO - Shutting down application
+2026-12-12 10:24:54,125 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 10:24:54,372 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 10:24:54,417 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 10:25:09,290 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 10:25:09,528 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 10:25:09,559 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 10:25:11,706 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 10:25:11,706 - recruitment_agent - INFO - Application startup complete
+2026-12-12 10:25:11,808 - recruitment_agent - INFO - Shutting down application
+2026-12-12 10:25:11,816 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 10:25:11,827 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 10:25:11,828 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 10:25:17,954 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 10:25:18,204 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 10:25:18,205 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 10:25:19,458 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 10:25:19,459 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:10:07,086 - recruitment_agent - INFO - Shutting down application
+2026-12-12 11:10:07,274 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 11:10:07,605 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 11:10:07,605 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 11:10:20,485 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:10:20,903 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:10:20,966 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:10:22,743 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:10:22,744 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:10:22,847 - recruitment_agent - INFO - Shutting down application
+2026-12-12 11:10:22,864 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 11:10:22,880 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 11:10:22,881 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 11:10:31,094 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:10:31,643 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:10:31,663 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:10:34,183 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:10:34,188 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:10:34,325 - recruitment_agent - INFO - Shutting down application
+2026-12-12 11:10:34,338 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 11:10:34,380 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 11:10:34,422 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 11:10:41,393 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:10:42,145 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:10:42,176 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:10:45,959 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:10:46,006 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:10:46,176 - recruitment_agent - INFO - Shutting down application
+2026-12-12 11:10:46,192 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 11:10:46,196 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 11:10:46,226 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 11:11:07,979 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:11:08,681 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:11:08,715 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:11:13,094 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:11:13,096 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:12:26,671 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:12:27,038 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:12:27,038 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:12:29,193 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:12:29,193 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:14:21,943 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:14:22,267 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:14:22,268 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:14:24,190 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:14:24,193 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:16:04,777 - recruitment_agent - INFO - Shutting down application
+2026-12-12 11:16:04,779 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 11:16:04,796 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 11:16:04,840 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 11:16:15,610 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:16:15,899 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:16:15,947 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:16:19,035 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:16:19,108 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:16:53,931 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:16:54,328 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:16:54,329 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:16:57,089 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:16:57,090 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:17:47,877 - recruitment_agent - INFO - Shutting down application
+2026-12-12 11:17:47,879 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 11:17:47,893 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 11:17:47,895 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 11:17:58,050 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:17:58,292 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:17:58,337 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:18:00,736 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:18:00,737 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:18:53,684 - recruitment_agent - INFO - Shutting down application
+2026-12-12 11:18:53,685 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 11:18:53,690 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 11:18:53,720 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 11:19:02,147 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:19:02,286 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:19:02,287 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:19:04,031 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:19:04,054 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:19:21,098 - recruitment_agent - INFO - Shutting down application
+2026-12-12 11:19:21,399 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 11:19:21,565 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 11:19:21,601 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 11:19:28,995 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:19:29,233 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:19:29,233 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:19:31,240 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:19:31,244 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:19:58,254 - recruitment_agent - INFO - Shutting down application
+2026-12-12 11:19:58,271 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 11:19:58,398 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 11:19:58,430 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 11:20:08,236 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:20:08,442 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:20:08,471 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:20:13,418 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:20:13,427 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:20:24,388 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:20:24,830 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:20:24,831 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:20:27,977 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:20:27,977 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:21:14,660 - recruitment_agent - INFO - Shutting down application
+2026-12-12 11:21:14,662 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 11:21:14,679 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 11:21:14,694 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 11:21:25,469 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:21:25,612 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:21:25,620 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:21:28,350 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:21:28,351 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:21:42,356 - recruitment_agent - INFO - Shutting down application
+2026-12-12 11:21:42,384 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 11:21:42,402 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 11:21:42,420 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 11:21:52,737 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:21:52,901 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:21:52,903 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:21:54,198 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:21:54,199 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:22:10,223 - recruitment_agent - INFO - Shutting down application
+2026-12-12 11:22:10,238 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 11:22:10,294 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 11:22:10,319 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 11:22:19,952 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:22:20,173 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:22:20,187 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:22:22,404 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:22:22,412 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:22:34,731 - recruitment_agent - INFO - Shutting down application
+2026-12-12 11:22:34,742 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 11:22:34,784 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 11:22:34,801 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 11:22:43,822 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:22:44,030 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:22:44,031 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:22:47,513 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:22:47,518 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:22:57,758 - recruitment_agent - INFO - Shutting down application
+2026-12-12 11:22:57,845 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 11:22:57,925 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 11:22:57,945 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 11:23:06,658 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:23:06,797 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:23:06,798 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:23:08,940 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:23:08,941 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:23:22,951 - recruitment_agent - INFO - Shutting down application
+2026-12-12 11:23:22,970 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 11:23:22,993 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 11:23:23,005 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 11:23:32,891 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:23:33,048 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:23:33,048 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:23:34,916 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:23:34,956 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:23:36,540 - recruitment_agent - INFO - Shutting down application
+2026-12-12 11:23:36,558 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 11:23:36,580 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 11:23:36,590 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 11:23:55,379 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:23:55,741 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:23:55,798 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:24:00,352 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:24:00,355 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:24:00,563 - recruitment_agent - INFO - Shutting down application
+2026-12-12 11:24:00,598 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 11:24:00,640 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 11:24:00,681 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 11:24:12,652 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:24:12,789 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:24:12,789 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:24:13,875 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:24:13,875 - recruitment_agent - INFO - Application startup complete
+2026-12-12 11:35:04,406 - recruitment_agent - INFO - Shutting down application
+2026-12-12 11:35:04,707 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 11:35:05,401 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 11:35:05,424 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 11:35:30,747 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 11:35:31,244 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 11:35:31,261 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 11:35:34,198 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 11:35:34,199 - recruitment_agent - INFO - Application startup complete
+2026-12-12 13:09:37,582 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 13:09:40,057 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 13:09:41,655 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 13:09:46,283 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 13:09:46,283 - recruitment_agent - INFO - Application startup complete
+2026-12-12 13:09:46,829 - recruitment_agent - INFO - Shutting down application
+2026-12-12 13:09:46,830 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 13:09:46,967 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 13:09:46,968 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 13:10:37,273 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 13:10:38,945 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 13:10:39,315 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 13:10:41,568 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 13:10:41,568 - recruitment_agent - INFO - Application startup complete
+2026-12-12 13:11:39,152 - recruitment_agent - INFO - Shutting down application
+2026-12-12 13:11:39,158 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 13:11:39,177 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 13:11:39,177 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 13:12:47,243 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 13:12:49,638 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 13:12:50,577 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 13:12:53,245 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 13:12:53,245 - recruitment_agent - INFO - Application startup complete
+2026-12-12 13:13:36,183 - recruitment_agent - INFO - Shutting down application
+2026-12-12 13:13:36,188 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 13:13:36,195 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 13:13:36,196 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 13:14:34,820 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 13:14:35,686 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 13:14:36,281 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 13:14:40,160 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 13:14:40,160 - recruitment_agent - INFO - Application startup complete
+2026-12-12 13:14:50,405 - recruitment_agent - INFO - Shutting down application
+2026-12-12 13:14:50,408 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 13:14:50,426 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 13:14:50,426 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 13:15:32,659 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 13:15:33,189 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 13:15:33,519 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 13:15:34,903 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 13:15:34,903 - recruitment_agent - INFO - Application startup complete
+2026-12-12 13:15:35,165 - recruitment_agent - INFO - Shutting down application
+2026-12-12 13:15:35,167 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 13:15:35,168 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 13:15:35,169 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 14:21:26,771 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 14:21:28,226 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 14:21:28,702 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 14:21:28,835 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 14:21:29,308 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 14:21:29,633 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 14:21:31,925 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 14:21:31,926 - recruitment_agent - INFO - Application startup complete
+2026-12-12 14:21:32,768 - recruitment_agent - INFO - Shutting down application
+2026-12-12 14:21:32,770 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 14:21:33,012 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 14:21:33,012 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 14:21:33,717 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 14:21:33,717 - recruitment_agent - INFO - Application startup complete
+2026-12-12 14:21:47,427 - recruitment_agent - INFO - Shutting down application
+2026-12-12 14:21:47,432 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 14:21:47,444 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 14:21:47,445 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 14:28:43,169 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 14:28:46,113 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 14:28:46,584 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 14:28:49,503 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 14:28:49,504 - recruitment_agent - INFO - Application startup complete
+2026-12-12 14:32:21,733 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 14:32:22,360 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 14:32:22,639 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 14:32:25,471 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 14:32:25,518 - recruitment_agent - INFO - Application startup complete
+2026-12-12 14:32:25,882 - recruitment_agent - INFO - Shutting down application
+2026-12-12 14:32:25,883 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 14:32:25,937 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 14:32:25,938 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 14:33:17,022 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 14:33:17,537 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 14:33:17,902 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 14:33:19,703 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 14:33:19,704 - recruitment_agent - INFO - Application startup complete
+2026-12-12 14:41:49,973 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 14:41:51,026 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 14:41:51,026 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 14:41:55,175 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 14:41:55,175 - recruitment_agent - INFO - Application startup complete
+2026-12-12 14:46:23,032 - recruitment_agent - INFO - Shutting down application
+2026-12-12 14:46:23,052 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 14:46:23,268 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 14:46:23,269 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 14:54:16,596 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 14:54:16,816 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 14:54:16,906 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 14:54:17,374 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 14:54:17,375 - recruitment_agent - INFO - Application startup complete
+2026-12-12 14:54:17,471 - recruitment_agent - INFO - Shutting down application
+2026-12-12 14:54:17,472 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 14:54:17,485 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 14:54:17,485 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 14:54:27,341 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 14:54:27,660 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 14:54:27,781 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 14:54:28,278 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 14:54:28,278 - recruitment_agent - INFO - Application startup complete
+2026-12-12 14:54:48,079 - recruitment_agent - INFO - Shutting down application
+2026-12-12 14:54:48,082 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 14:54:48,086 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 14:54:48,087 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 14:54:56,658 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 14:54:56,875 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 14:54:56,966 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 14:54:57,415 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 14:54:57,415 - recruitment_agent - INFO - Application startup complete
+2026-12-12 14:54:57,516 - recruitment_agent - INFO - Shutting down application
+2026-12-12 14:54:57,517 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 14:54:57,529 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 14:54:57,529 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 15:00:12,785 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 15:00:13,129 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 15:00:13,258 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 15:00:13,830 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 15:00:13,830 - recruitment_agent - INFO - Application startup complete
+2026-12-12 17:34:36,456 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 17:34:39,353 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 17:34:39,524 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 17:34:40,455 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 17:34:40,455 - recruitment_agent - INFO - Application startup complete
+2026-12-12 17:35:01,991 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 17:35:02,283 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 17:35:02,283 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 17:35:03,185 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 17:35:03,186 - recruitment_agent - INFO - Application startup complete
+2026-12-12 17:55:19,780 - recruitment_agent - INFO - Shutting down application
+2026-12-12 17:55:19,782 - recruitment_agent - INFO - Mindcase client closed
+2026-12-12 17:55:19,807 - recruitment_agent - INFO - Database engine disposed
+2026-12-12 17:55:19,809 - recruitment_agent - INFO - Application shutdown complete
+2026-12-12 17:55:25,745 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 17:55:26,200 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 17:55:26,202 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 17:55:27,206 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 17:55:27,207 - recruitment_agent - INFO - Application startup complete
+2026-12-12 20:40:31,690 - recruitment_agent - INFO - Starting Recruitment Lead Generation API
+2026-12-12 20:40:33,318 - recruitment_agent - INFO - Database tables created successfully
+2026-12-12 20:40:33,319 - recruitment_agent - INFO - Apify client created successfully
+2026-12-12 20:40:34,711 - recruitment_agent - INFO - Mindcase client created successfully
+2026-12-12 20:40:34,711 - recruitment_agent - INFO - Application startup complete
