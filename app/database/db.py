@@ -22,10 +22,16 @@ elif not DATABASE_URL.startswith("postgresql+asyncpg://"):
         "(postgresql:// or postgresql+asyncpg://)"
     )
 
+# Add SSL connection args for Supabase (required)
+connect_args = {}
+if "sslmode" not in DATABASE_URL.lower():
+    connect_args["ssl"] = "require"
+
 engine = create_async_engine(
     DATABASE_URL,
     echo=False,
     future=True,
+    connect_args=connect_args,
 )
 
 AsyncSessionLocal = async_sessionmaker(

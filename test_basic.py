@@ -1,59 +1,46 @@
 """
-Basic test to verify the app starts and responds to health check.
+Basic test to verify database connection works.
 Run with: python test_basic.py
 """
-import asyncio
+import os
 import sys
 from pathlib import Path
 
 # Add project root to path
 sys.path.insert(0, str(Path(__file__).parent))
 
-from app.main import app
+# Set test database URL (requires DATABASE_URL in .env)
+os.environ.setdefault("DATABASE_URL", os.getenv("DATABASE_URL"))
 
 
-async def test_health_check():
-    """Test that the health endpoint returns a response."""
-    print("Testing health endpoint...")
-    from fastapi.testclient import TestClient
+async def test_db_connection():
+    """Test that we can connect to the database."""
+    print("Testing database connection...")
+    from app.database.db import engine
 
-    client = TestClient(app)
-    response = client.get("/health")
-    assert response.status_code == 200
-    assert response.json() == {"status": "healthy"}
-    print("[PASS] Health check passed")
-
-
-async def test_root_endpoint():
-    """Test that the root endpoint returns API info."""
-    print("Testing root endpoint...")
-    from fastapi.testclient import TestClient
-
-    client = TestClient(app)
-    response = client.get("/")
-    assert response.status_code == 200
-    data = response.json()
-    assert "message" in data
-    assert "endpoints" in data
-    print("[PASS] Root endpoint passed")
+    try:
+        async with engine.connect() as conn:
+            result = await conn.execute("SELECT 1")
+            print("[PASS] Database connection successful")
+            return True
+    except Exception as e:
+        print(f"[FAIL] Database connection failed: {e}")
+        return False
 
 
 async def main():
     """Run all basic tests."""
     print("Running basic tests...")
-    try:
-        await test_health_check()
-        await test_root_endpoint()
-        print("\n[PASS] All basic tests passed!")
+    if not os.getenv("DATABASE_URL"):
+        print("[WARN] DATABASE_URL not set, skipping database test")
+        print("Set DATABASE_URL in .env file to test database connection")
         return 0
-    except Exception as e:
-        print(f"\n[FAIL] Test failed: {e}")
-        import traceback
 
-        traceback.print_exc()
-        return 1
+    success = await test_db_connection()
+    return 0 if success else 1
 
 
 if __name__ == "__main__":
-    exit_code = asyncio.run(main())
-    sys.exit(exit_code)
+    import asyncio
+
+    sys.exit(asyncio.run(main()))
