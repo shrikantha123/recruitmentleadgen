@@ -40,6 +40,12 @@ env/
 logs/
 *.log
 
+# Data directories
+data/
+
+# Frontend
+frontend/
+
 # Database
 *.db
 *.sqlite
