@@ -1,65 +1,75 @@
-# Deployment Guide for Render
+# Deployment Guide for Render with Supabase
 
-This guide will help you deploy the Recruitment Agent application to Render.
+This guide will help you deploy the Recruitment Agent application to Render using Supabase as the database.
 
 ## Prerequisites
 
 1. **Render Account**: Sign up at [render.com](https://render.com)
-2. **GitHub Account**: Your code must be on GitHub (already done: https://github.com/shrikantha123/recruitmentleadgen)
-3. **API Keys**: Have your Apify and Mindcase API keys ready
+2. **Supabase Account**: Sign up at [supabase.com](https://supabase.com)
+3. **GitHub Account**: Your code must be on GitHub (already done: https://github.com/shrikantha123/recruitmentleadgen)
+4. **API Keys**: Have your Apify and Mindcase API keys ready
 
-## Step 1: Set Up PostgreSQL Database on Render
+## Step 1: Set Up Supabase Database
 
-1. Log in to your Render dashboard
-2. Click **New** → **PostgreSQL**
+1. Log in to your Supabase dashboard
+2. Click **New Project**
 3. Fill in the details:
-   - **Name**: `recruitment-db`
-   - **Database Name**: `leadgen`
-   - **User**: `postgres`
+   - **Name**: `recruitment-agent`
+   - **Database Password**: Choose a strong password (save it!)
    - **Region**: Choose the region closest to your users
-   - **Plan**: Select **Free** or paid plan based on your needs
-4. Click **Create Database**
-5. Wait for the database to be created (takes 2-3 minutes)
-6. Copy the **Internal Database URL** from the database page (you'll need this later)
+   - **Pricing Plan**: Free (500MB storage, 2 concurrent connections)
+4. Click **Create new project**
+5. Wait for the project to be created (takes 1-2 minutes)
+
+### Get Your Database Connection String
+
+1. Go to your Supabase project dashboard
+2. Click **Settings** → **Database**
+3. Scroll to **Connection String**
+4. Copy the **URI** format connection string
+5. **Important**: Replace `postgresql://` with `postgresql+asyncpg://` for SQLAlchemy
+
+The connection string format should look like:
+```
+postgresql+asyncpg://postgres:[YOUR-PASSWORD]@db.[PROJECT-REF].supabase.co:5432/postgres
+```
+
+### Enable Database Access
+
+1. In Supabase dashboard, go to **Settings** → **Database**
+2. Scroll to **Connection pooling**
+3. Enable **Transaction mode** pooling (recommended for production)
+4. Copy the **Pooling URI** if you want to use connection pooling:
+```
+postgresql+asyncpg://postgres.[PROJECT-REF]:[YOUR-PASSWORD]@aws-0-[REGION].pooler.supabase.com:6543/postgres
+```
 
 ## Step 2: Configure Environment Variables
 
-After creating the database, you need to set up environment variables for your web service.
-
-### Get Your Database URL
-1. Go to your PostgreSQL database in Render
-2. Copy the **Internal Database URL** (format: `postgresql://postgres:password@host:port/leadgen`)
-3. **Important**: Replace `postgresql://` with `postgresql+asyncpg://` for SQLAlchemy
-
-### Prepare Your API Keys
+### Prepare Your Environment Variables
+- **DATABASE_URL**: Your Supabase connection string (with `postgresql+asyncpg://` prefix)
 - **APIFY_API_TOKEN**: Your Apify API token
 - **MINDCASE_API_KEY**: Your Mindcase API key
 
-## Step 3: Deploy the Web Service
+## Step 3: Deploy the Web Service on Render
 
 ### Option A: Using render.yaml (Recommended)
 
-1. Make sure `render.yaml` is in your repository root
-2. Push the `render.yaml` file to GitHub:
-   ```bash
-   git add render.yaml
-   git commit -m "Add Render deployment configuration"
-   git push origin master
-   ```
-
-3. In Render dashboard:
+1. Make sure `render.yaml` is in your repository root (already added)
+2. In Render dashboard:
    - Click **New** → **Web Service**
    - Connect to your GitHub repository: `shrikantha123/recruitmentleadgen`
    - Render will detect the `render.yaml` file automatically
    - Click **Create Web Service**
 
-4. After creation, add your environment variables:
+3. After creation, add your environment variables:
    - Go to your web service in Render
    - Click **Environment** tab
    - Add the following environment variables:
+     - `DATABASE_URL`: Your Supabase connection string (with `postgresql+asyncpg://` prefix)
      - `APIFY_API_TOKEN`: Your Apify API token
      - `MINDCASE_API_KEY`: Your Mindcase API key
-   - The `DATABASE_URL` will be automatically configured from render.yaml
+   - Click **Save Changes**
 
 ### Option B: Manual Configuration
 
@@ -68,13 +78,13 @@ After creating the database, you need to set up environment variables for your w
    - Connect to your GitHub repository: `shrikantha123/recruitmentleadgen`
    - Configure:
      - **Name**: `recruitment-agent`
-     - **Region**: Same as your database
+     - **Region**: Choose any region (Supabase is global)
      - **Branch**: `master`
      - **Runtime**: `Python 3`
      - **Build Command**: `pip install -r requirements.txt`
      - **Start Command**: `uvicorn app.main:app --host 0.0.0.0 --port $PORT`
    - Click **Advanced** → **Add Environment Variable**:
-     - `DATABASE_URL`: Your PostgreSQL connection string (with `postgresql+asyncpg://`)
+     - `DATABASE_URL`: Your Supabase connection string (with `postgresql+asyncpg://` prefix)
      - `APIFY_API_TOKEN`: Your Apify API token
      - `MINDCASE_API_KEY`: Your Mindcase API key
    - Click **Create Web Service**
@@ -105,16 +115,40 @@ After creating the database, you need to set up environment variables for your w
 
 The application will automatically create tables on startup. However, if you need to verify:
 
-1. Go to your PostgreSQL database in Render
-2. Click **Connect** → **External Connection**
-3. Use a PostgreSQL client to connect and verify tables were created
+### Using Supabase SQL Editor
+
+1. Go to your Supabase project dashboard
+2. Click **SQL Editor** → **New query**
+3. Run this query to verify tables:
+```sql
+SELECT table_name 
+FROM information_schema.tables 
+WHERE table_schema = 'public'
+ORDER BY table_name;
+```
+
+### Using Table Editor
+
+1. Go to your Supabase project dashboard
+2. Click **Table Editor**
+3. You should see all tables created automatically:
+   - companies
+   - enriched_leads
+   - final_leads
+   - linkedin_jobs
+   - mindcase_companies
+   - mindcase_founders
+   - naukri_jobs
+   - pipeline_runs
+   - stage_runs
 
 ## Important Notes
 
 ### Free Tier Limitations
-- Render Free tier services spin down after 15 minutes of inactivity
-- Cold starts can take 30-60 seconds
-- Database free tier has 90MB storage limit
+- **Render Free tier**: Web services spin down after 15 minutes of inactivity
+- **Render Cold starts**: Can take 30-60 seconds
+- **Supabase Free tier**: 500MB database storage, 2 concurrent connections
+- **Supabase Limits**: 50MB file storage, 1GB bandwidth per month
 
 ### Environment Variables Security
 - Never commit `.env` file to GitHub (already in `.gitignore`)
@@ -124,7 +158,9 @@ The application will automatically create tables on startup. However, if you nee
 ### Database Connection
 - The app uses `asyncpg` driver for async PostgreSQL operations
 - Make sure your `DATABASE_URL` uses `postgresql+asyncpg://` prefix
+- **Supabase Connection Pooling**: Enable transaction mode pooling for better performance
 - The database connection pool is automatically managed by SQLAlchemy
+- Supabase provides automatic backups and point-in-time recovery
 
 ### Scaling
 - For production, consider upgrading to paid plans
@@ -139,9 +175,11 @@ The application will automatically create tables on startup. However, if you nee
 - Verify Python version compatibility
 
 ### Database Connection Error
-- Verify `DATABASE_URL` format is correct
-- Check if database is in the same region as web service
-- Ensure database is not in a suspended state
+- Verify `DATABASE_URL` format is correct (use `postgresql+asyncpg://` prefix)
+- Check if Supabase project is active (not paused)
+- Verify your database password is correct
+- Ensure Supabase project is not suspended due to limits
+- Check Supabase status page: https://status.supabase.com
 
 ### 502 Bad Gateway
 - Service might be spinning up (wait 1-2 minutes)
@@ -165,10 +203,13 @@ The application will automatically create tables on startup. However, if you nee
 
 ## Cost Optimization
 
-1. **Database**: Consider using a paid plan for production (starts at $7/month)
-2. **Web Service**: Free tier is sufficient for development/testing
+1. **Supabase Database**: Free tier includes 500MB storage (sufficient for most use cases)
+   - Pro plan starts at $25/month for 8GB storage
+2. **Render Web Service**: Free tier is sufficient for development/testing
+   - Standard plan starts at $7/month for better performance
 3. **Monitoring**: Set up alerts for downtime or errors
-4. **Backups**: Enable automated database backups (paid plans only)
+4. **Backups**: Supabase provides automatic daily backups on free tier
+5. **Connection Pooling**: Use Supabase connection pooling to reduce connection costs
 
 ## Next Steps
 
@@ -177,6 +218,25 @@ The application will automatically create tables on startup. However, if you nee
 3. Set up monitoring and alerting
 4. Implement CI/CD pipeline
 5. Add automated testing before deployment
+
+## Supabase Benefits
+
+### Why Supabase?
+- **Free Tier**: 500MB database storage, 2 concurrent connections
+- **Built-in Features**: Authentication, storage, real-time subscriptions
+- **PostgreSQL**: Full PostgreSQL database with extensions
+- **Dashboard**: Easy-to-use web interface for database management
+- **Backups**: Automatic daily backups, point-in-time recovery
+- **API**: Auto-generated REST and GraphQL APIs
+- **Security**: Row-level security, built-in authentication
+
+### Supabase Dashboard Features
+- **Table Editor**: Visual database management
+- **SQL Editor**: Run SQL queries directly
+- **Database Logs**: View query logs and performance
+- **API Docs**: Auto-generated API documentation
+- **Authentication**: Built-in user management
+- **Storage**: File storage for attachments
 
 ## Support
 
