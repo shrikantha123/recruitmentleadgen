@@ -369,7 +369,7 @@ function applyPipelineResult(j){
  })));
  return {stages,leads};
 }
-async function runSearch(k,ev){ev.preventDefault();const b=$("go"),pg=$("pg");b.disabled=true;b.textContent="Running…";$("er").innerHTML="";
+async async function runSearch(k,ev){ev.preventDefault();const b=$("go"),pg=$("pg");b.disabled=true;b.textContent="Running…";$("er").innerHTML="";
  const steps=k=="wk"?["Scraping selected sources","Fetching founders","Combining companies","Enriching leads","Ranking leads","Preparing results"]:["Connecting to "+T[k][0],"Scraping & processing results"];
  let sec=0;const renderPg=()=>{const active=k=="wk"?Math.min(Math.floor(sec/12),steps.length-1):Math.min(Math.floor(sec/4),steps.length-1);pg.innerHTML=`<div class="prog"><div class="prog-top"><span>${steps[active]}…</span><span class="prog-time">${sec}s</span></div><div class="prog-bar"><i></i></div><div class="prog-steps">${steps.map((s,i)=>`<div class="prog-step ${i<active?"done":i==active?"act":""}"><span>${i<active?"✓":i==active?"●":"○"}</span><span>${s}</span></div>`).join("")}</div></div>`};
  renderPg();const timer=setInterval(()=>{sec++;if($("pg"))renderPg()},1000);
