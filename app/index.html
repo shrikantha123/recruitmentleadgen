@@ -82,6 +82,75 @@ td{border:0;display:flex;justify-content:space-between;gap:14px;padding:5px 0;ma
 td::before{content:attr(data-label);color:var(--mut);font-weight:600;text-align:left;flex-shrink:0}td.pri{display:block;text-align:left;font-size:16px;padding-right:80px}td.pri::before,td.ck::before,td.act::before{display:none}
 td.ck{position:absolute;top:14px;right:14px;width:auto;padding:0}td.act{position:absolute;top:8px;right:46px;padding:0}.sn{font-size:38px}}
 @media(max-width:760px){.lead-table td.act{position:static;display:flex;justify-content:flex-end;padding:6px 0 0}}
+
+/* Leads Finder modal refresh */
+#md .mb.leads-finder{
+ width:min(920px,calc(100vw - 32px));max-height:min(92dvh,920px);padding:0;overflow:hidden;
+ display:flex;flex-direction:column;border:1px solid var(--line);
+ box-shadow:0 28px 90px rgba(0,0,0,.38)
+}
+.mb.leads-finder .lf-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;padding:23px 28px 19px;border-bottom:1px solid var(--line);flex-shrink:0}
+.mb.leads-finder .lf-kicker{display:block;color:var(--red);font-size:10px;font-weight:800;letter-spacing:1.5px;margin-bottom:7px}
+.mb.leads-finder .lf-head h2{display:block;margin:0;font-size:22px;font-weight:700;letter-spacing:-.7px;line-height:1.2}
+.mb.leads-finder .lf-head p{margin-top:6px;color:var(--mut);font-size:12.5px}
+.mb.leads-finder .lf-head>button{width:34px;height:34px;display:grid;place-items:center;border:0;border-radius:50%;background:var(--soft);color:var(--ink);font-size:22px;line-height:1;flex-shrink:0}
+.mb.leads-finder #sf{display:flex;flex:1;min-height:0;flex-direction:column;overflow:hidden;gap:0}
+.mb.leads-finder .lf-scroll{flex:1;min-height:0;overflow:auto;padding:20px 28px 12px;scrollbar-width:thin;scrollbar-color:var(--mut) transparent}
+.mb.leads-finder .lf-intro{display:flex;align-items:center;gap:12px;padding:13px 15px;margin-bottom:16px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+.mb.leads-finder .lf-intro-mark{width:30px;height:30px;display:grid;place-items:center;flex-shrink:0;border-radius:10px;background:var(--card);color:var(--red);font-size:16px}
+.mb.leads-finder .lf-intro strong{font-size:12.5px;font-weight:700}
+.mb.leads-finder .lf-intro p{margin-top:3px;color:var(--mut);font-size:11.5px;line-height:1.45}
+.mb.leads-finder .lf-section{padding:17px 18px 13px;margin-bottom:13px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.mb.leads-finder .lf-section-head{display:flex;align-items:center;gap:11px;margin-bottom:8px}
+.mb.leads-finder .lf-number{width:28px;height:28px;display:grid;place-items:center;flex-shrink:0;border-radius:9px;background:var(--soft);color:var(--red);font-size:11px;font-weight:800}
+.mb.leads-finder .lf-section-head h3{font-size:13px;font-weight:700;margin:0}
+.mb.leads-finder .lf-section-head p{margin-top:3px;color:var(--mut);font-size:11px;line-height:1.4}
+.mb.leads-finder .lf-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+.mb.leads-finder .lf-grid>.lf-full{grid-column:1/-1}
+.mb.leads-finder .fl{display:block;margin:9px 0 8px;min-width:0}
+.mb.leads-finder .fl>span{display:block;margin-bottom:6px;font-size:12px;font-weight:700}
+.mb.leads-finder .fl small{display:block;margin-top:6px;color:var(--mut);font-size:10.5px;line-height:1.45}
+.mb.leads-finder .fl input:not([type=checkbox]),.mb.leads-finder .fl select:not([multiple]),.mb.leads-finder .mp-trigger{
+ width:100%;min-height:43px;padding:10px 13px;border:1px solid var(--line);border-radius:11px;background:var(--soft);color:var(--ink);font-size:12.5px;outline:none
+}
+.mb.leads-finder .fl input:focus,.mb.leads-finder .fl select:focus,.mb.leads-finder .mp-trigger:focus-visible{border-color:var(--red);box-shadow:0 0 0 3px rgba(225,29,46,.12)}
+.mb.leads-finder .fl select:not([multiple]){appearance:none;padding-right:38px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%239b9ba5' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center}
+.mb.leads-finder .mp-picker{position:relative}
+.mb.leads-finder .mp-trigger{display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left;cursor:pointer}
+.mb.leads-finder .mp-summary{display:flex;align-items:center;flex-wrap:wrap;gap:5px;min-width:0;overflow:hidden}
+.mb.leads-finder .mp-chip{display:inline-block;max-width:190px;padding:4px 8px;border:1px solid var(--line);border-radius:7px;background:var(--card);font-size:10.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mb.leads-finder .mp-more{font-size:10.5px;color:var(--mut);font-weight:700;white-space:nowrap}
+.mb.leads-finder .mp-placeholder{color:var(--mut);font-weight:500}
+.mb.leads-finder .mp-chevron{color:var(--mut);font-size:18px;line-height:1;flex-shrink:0}
+.mb.leads-finder .mp-menu{position:absolute;top:calc(100% + 7px);left:0;right:0;z-index:80;padding:9px;border:1px solid var(--line);border-radius:13px;background:var(--card);box-shadow:0 16px 36px rgba(0,0,0,.22)}
+.mb.leads-finder .mp-menu[hidden]{display:none}
+.mb.leads-finder .mp-search{padding-bottom:8px}
+.mb.leads-finder .mp-search input{width:100%;height:36px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--soft);color:var(--ink);font-size:11.5px}
+.mb.leads-finder .mp-options{max-height:190px;overflow:auto;display:grid;gap:2px;scrollbar-width:thin}
+.mb.leads-finder .mp-option{display:flex;align-items:center;gap:9px;padding:7px 8px;border-radius:7px;color:var(--ink);font-size:11.5px;cursor:pointer}
+.mb.leads-finder .mp-option:hover{background:var(--soft)}
+.mb.leads-finder .mp-option input{width:14px;height:14px;margin:0;accent-color:var(--red);flex-shrink:0}
+.mb.leads-finder .lf-footer{flex-shrink:0;padding:12px 28px 18px;border-top:1px solid var(--line);background:var(--card)}
+.mb.leads-finder .lf-footer-row{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.mb.leads-finder .lf-footer-row>span{color:var(--mut);font-size:10.5px}
+.mb.leads-finder .lf-footer .btn{min-width:180px;padding:12px 20px;border-radius:11px;font-size:12.5px}
+.mb.leads-finder .lf-footer .btn span{margin-left:8px;font-size:15px}
+.mb.leads-finder .prog{margin:0 0 10px;padding:10px 12px}
+.mb.leads-finder .er,.mb.leads-finder .lf-footer .er{margin:0 0 10px}
+.mb.leads-finder .lf-footer #pg:empty,.mb.leads-finder .lf-footer #er:empty{display:none}
+@media(max-width:640px){
+ #md .mb.leads-finder{width:calc(100vw - 16px);max-height:94dvh;border-radius:18px}
+ .mb.leads-finder .lf-head{padding:18px 17px 15px}
+ .mb.leads-finder .lf-head h2{font-size:19px}
+ .mb.leads-finder .lf-scroll{padding:14px 15px 8px}
+ .mb.leads-finder .lf-section{padding:14px 13px 10px}
+ .mb.leads-finder .lf-grid{grid-template-columns:1fr}
+ .mb.leads-finder .lf-grid>.lf-full{grid-column:auto}
+ .mb.leads-finder .lf-footer{padding:11px 15px 14px}
+ .mb.leads-finder .lf-footer-row{align-items:stretch;flex-direction:column;gap:9px}
+ .mb.leads-finder .lf-footer .btn{width:100%}
+}
+
 </style></head><body>
 <div class="shell">
 <header class="tb"><div class="lg"><img src="data:image/jpeg;base64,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" alt="Shahak Talent Solution logo">Shahak Talent</div><nav id="nav" aria-label="Sections"></nav>
@@ -211,15 +280,57 @@ const WK_SECS=[
  {id:"mindcase",title:"Mindcase Funding",fields:[...opt(FORMS.mc),Ck("enabled","Include Mindcase companies and founders",false)]}
 ];
 const esc=s=>String(s??"").replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");
+function multiField(f,id,lab){
+ const nativeOptions=f.opts.map(o=>{const[v,l]=Array.isArray(o)?o:[o,o];return'<option value="'+esc(v)+'" '+((f.d||[]).includes(v)?'selected':'')+'>'+esc(l)+'</option>'}).join("");
+ const menuOptions=f.opts.map(o=>{const[v,l]=Array.isArray(o)?o:[o,o];return'<label class="mp-option" data-search="'+esc(String(l).toLowerCase())+'"><input type="checkbox" data-value="'+esc(v)+'" '+((f.d||[]).includes(v)?'checked':'')+' onchange="setMultiValue(\''+id+'\',this.dataset.value,this.checked)"><span>'+esc(l)+'</span></label>'}).join("");
+ return'<div class="mp-picker" id="'+id+'_picker"><select id="'+id+'" multiple hidden aria-label="'+lab+'">'+nativeOptions+'</select><button class="mp-trigger" id="'+id+'_trigger" type="button" aria-expanded="false" onclick="toggleMulti(\''+id+'\')"><span class="mp-summary" id="'+id+'_summary">Choose options</span><span class="mp-chevron">⌄</span></button><div class="mp-menu" id="'+id+'_menu" hidden><div class="mp-search"><input id="'+id+'_search" type="search" placeholder="Search options..." autocomplete="off" oninput="filterMulti(\''+id+'\',this.value)"></div><div class="mp-options" id="'+id+'_options">'+menuOptions+'</div></div></div>';
+}
+function updateMulti(id){
+ const select=$(id),summary=$(id+"_summary");if(!select||!summary)return;
+ const values=Array.from(select.selectedOptions).map(o=>o.textContent);
+ summary.innerHTML=values.length?values.slice(0,2).map(v=>'<span class="mp-chip">'+esc(v)+'</span>').join("")+(values.length>2?'<span class="mp-more">+'+(values.length-2)+'</span>':''):'<span class="mp-placeholder">Choose options</span>';
+}
+function closeMultiMenus(){
+ document.querySelectorAll(".mp-menu").forEach(menu=>{menu.hidden=true;const trigger=menu.parentElement.querySelector(".mp-trigger");if(trigger)trigger.setAttribute("aria-expanded","false")});
+}
+function toggleMulti(id){
+ const menu=$(id+"_menu"),trigger=$(id+"_trigger");if(!menu)return;
+ const shouldOpen=menu.hidden;closeMultiMenus();
+ if(shouldOpen){menu.hidden=false;if(trigger)trigger.setAttribute("aria-expanded","true");const search=$(id+"_search");if(search)search.focus()}
+}
+function filterMulti(id,value){
+ const options=$(id+"_options");if(!options)return;const q=String(value||"").toLowerCase().trim();
+ options.querySelectorAll(".mp-option").forEach(option=>{option.hidden=!option.dataset.search.includes(q)});
+}
+function setMultiValue(id,value,checked){
+ const select=$(id);if(!select)return;
+ const option=Array.from(select.options).find(o=>o.value===value);if(option)option.selected=checked;
+ updateMulti(id);
+}
+document.addEventListener("click",e=>{if(!e.target.closest(".mp-picker"))closeMultiMenus()});
 function field(f,pfx="f_"){const id=pfx+f.n,hint=f.hint?`<small>${esc(f.hint)}</small>`:"",lab=esc(f.label)+(f.req?" *":"");
  if(f.t=="chk")return`<label class="fl ck2"><input type="checkbox" id="${id}" ${f.d?"checked":""}><span>${lab}</span></label>`;
- let i;if(f.t=="multi")i=`<select id="${id}" multiple size="6" aria-label="${lab}">${f.opts.map(o=>{const[v,l]=Array.isArray(o)?o:[o,o];return`<option value="${esc(v)}" ${(f.d||[]).includes(v)?"selected":""}>${esc(l)}</option>`}).join("")}</select>`;
+ let i;if(f.t=="multi")i=multiField(f,id,lab);
  else if(f.t=="sel")i=`<select id="${id}">${f.opts.map(o=>{const[v,l]=Array.isArray(o)?o:[o,o];return`<option value="${esc(v)}" ${v===f.d?"selected":""}>${esc(l)}</option>`}).join("")}</select>`;
  else if(f.t=="num")i=`<input type="number" id="${id}" value="${f.d??""}" ${f.min!=null?`min="${f.min}"`:""}>`;
  else if(f.t=="date")i=`<input type="date" id="${id}">`;
  else i=`<input type="text" id="${id}" value="${esc(f.d)}" placeholder="${esc(f.ph||"")}" ${f.req?"required":""}>`;
  return`<label class="fl"><span>${lab}</span>${i}${hint}</label>`}
 function openSearch(k){
+ if(k==="el"){
+  const groups=[
+   {title:"People & roles",description:"Choose the job titles and seniority of the people you want to reach.",fields:["job_titles","seniority_level","email_status"],full:["job_titles"]},
+   {title:"Location",description:"Target a country or specific cities. City targeting takes precedence when entered.",fields:["country","city"],full:[]},
+   {title:"Company filters",description:"Narrow results by industry, employee size and funding stage.",fields:["industry","size","funding"],full:["industry"]},
+   {title:"Search volume",description:"Start small, review the results, then increase the number of leads.",fields:["fetch_count"],full:[]}
+  ];
+  const groupHtml=groups.map((g,i)=>'<section class="lf-section"><div class="lf-section-head"><span class="lf-number">0'+(i+1)+'</span><div><h3>'+g.title+'</h3><p>'+g.description+'</p></div></div><div class="lf-grid">'+g.fields.map(n=>'<div class="'+(g.full.includes(n)?"lf-full":"")+'">'+field(FORMS.el.find(f=>f.n===n))+'</div>').join("")+'</div></section>').join("");
+  show('<div class="lf-head"><div class="lf-title-wrap"><span class="lf-kicker">LEAD FINDER</span><h2>Find the right decision-makers</h2><p>Set your audience, location and company criteria.</p></div>'+X+'</div><form id="sf" autocomplete="off" onsubmit="runSearch(\'el\',event)"><div class="lf-scroll"><div class="lf-intro"><span class="lf-intro-mark">✦</span><div><strong>Build a focused lead search</strong><p>Use only the filters that matter. Leave any filter unchanged to keep its default.</p></div></div>'+groupHtml+'</div><div class="lf-footer"><div id="pg"></div><div id="er"></div><div class="lf-footer-row"><span>Searches use Apify credits.</span><button class="btn r" id="go" type="submit">Find leads <span aria-hidden="true">→</span></button></div></div></form>');
+  const modal=$("md").querySelector(".mb");modal.classList.add("wide","leads-finder");
+  FORMS.el.filter(f=>f.t==="multi").forEach(f=>updateMulti("f_"+f.n));
+  return;
+ }
+
  const bodyHtml=k=="wk"
   ?WK_SECS.map((s,i)=>`<div class="sec" id="ws_${i}" ${i?"hidden":""}><div class="sec-h"><span class="sec-n">${i+1}</span><span>${s.title}</span><span class="mu" style="margin-left:auto;font-weight:500;font-size:12px">Step ${i+1} of ${WK_SECS.length}</span></div><div class="fg">${s.fields.filter(f=>f.t!="chk").map(f=>field(f,`w_${s.id}_`)).join("")}</div><div class="cks">${s.fields.filter(f=>f.t=="chk").map(f=>field(f,`w_${s.id}_`)).join("")}</div><div style="display:flex;gap:8px;margin-top:12px">${i?`<button class="btn l" type="button" onclick="wkStep(${i-1})" style="flex:1">Back</button>`:""}${i<WK_SECS.length-1?`<button class="btn" type="button" onclick="wkStep(${i+1})" style="flex:1">Next: ${WK_SECS[i+1].title} →</button>`:`<button class="btn r" id="go" type="submit" style="flex:1">Run workflow</button>`}</div></div>`).join("")
   :`<div class="fg">${FORMS[k].filter(f=>f.t!="chk").map(f=>field(f)).join("")}</div><div class="cks">${FORMS[k].filter(f=>f.t=="chk").map(f=>field(f)).join("")}</div>`;
