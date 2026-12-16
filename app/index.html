@@ -319,7 +319,7 @@ function field(f,pfx="f_"){const id=pfx+f.n,hint=f.hint?`<small>${esc(f.hint)}</
 function openSearch(k){
  if(k==="el"){
   const groups=[
-   {title:"People & roles",description:"Choose the job titles and seniority of the people you want to reach.",fields:["job_titles","seniority_level","email_status"],full:["job_titles"]},
+   {title:"People & roles",description:"Choose the job titles and seniority of the people you want to reach.",fields:["job_titles","seniority_level","email_type"],full:["job_titles"]},
    {title:"Location",description:"Target a country or specific cities. City targeting takes precedence when entered.",fields:["country","city"],full:[]},
    {title:"Company filters",description:"Narrow results by industry, employee size and funding stage.",fields:["industry","size","funding"],full:["industry"]},
    {title:"Search volume",description:"Start small, review the results, then increase the number of leads.",fields:["fetch_count"],full:[]}
