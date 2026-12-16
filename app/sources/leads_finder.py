@@ -91,9 +91,7 @@ class LeadsFinderSource:
             "maxResults": min(int(filters.get("fetch_count") or self.DEFAULT_FETCH_COUNT), 10000),
             "previewOnly": False,
             "emailType": filters.get("email_type") or "any",
-            "includePhones": True,
-            "includeSocialLinks": False,
-        }
+                    }
         if filters.get("job_titles"): actor_input["jobTitles"] = filters["job_titles"]
         if filters.get("industry"): actor_input["industries"] = filters["industry"]
         if filters.get("seniority_level"): actor_input["seniority"] = filters["seniority_level"]
@@ -172,17 +170,17 @@ class LeadsFinderSource:
                 item, "functionalLevel", "department"
             ),
             "email": _get_item_field(item, "email", "workEmail"),
-            "email_status": _get_item_field(item, "_status", "emailType"),
-            "personal_email": (_get_item_field(item, "email") if _get_item_field(item, "emailType") == "personal" else _get_item_field(item, "personalEmail")),
+            "email_status": _get_item_field(item, "emailStatus"),
+            "personal_email": _get_item_field(item, "otherEmail", "personalEmail"),
             "phone": _get_item_field(
-                item, "mobileNumber", "phone", "phoneNumber"
+                item, "mobile", "phone", "phoneNumber"
             ),
             "linkedin_url": normalize_linkedin_url(
-                _get_item_field(item, "linkedinUrl", "linkedin")
+                _get_item_field(item, "profileUrl", "linkedinUrl", "linkedin")
             ),
             "city": loc.get("city") or _get_item_field(item, "companyCity", "city") or (_get_item_field(item, "location") or "").split(",")[0].strip() or None,
             "state": loc.get("state") or _get_item_field(item, "companyRegion", "state"),
-            "country": loc.get("country") or _get_item_field(item, "countryCode", "companyCountry", "country"),
+            "country": loc.get("country") or _get_item_field(item, "country", "companyCountry"),
             "industry": _get_item_field(item, "companyIndustry", "industry"),
             "employee_size": _get_item_field(item, "companySize", "companySizeRange", "size"),
             "company_total_funding": _get_item_field(

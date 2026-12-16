@@ -5,7 +5,7 @@ from typing import List, Literal, Optional
 from pydantic import BaseModel, Field, field_validator
 
 EmailType = Literal["any", "work", "personal"]
-Seniority = Literal["cxo", "vp", "director", "manager", "founder", "other", "owner", "head", "partner", "senior", "entry", "intern"]
+Seniority = Literal["cxo", "vp", "director", "manager", "founder", "other", "owner", "head", "partner", "senior", "entry", "other"]
 CompanySize = Literal["1-10", "11-20", "21-50", "51-100", "101-200", "201-500", "501-1000", "1001-2000", "2001-5000", "5001-10000", "10001-20000", "20001-50000", "50000+"]
 
 class LeadsFinderInput(BaseModel):
