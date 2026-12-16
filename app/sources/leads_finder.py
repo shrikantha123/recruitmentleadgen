@@ -124,7 +124,10 @@ class LeadsFinderSource:
             if status in {"READY", "RUNNING"} and run_id:
                 run_client = self.client.run(run_id)
                 while status in {"READY", "RUNNING"}:
-                    run = await run_client.wait_for_finish(wait_secs=60)
+                    finished_run = await run_client.wait_for_finish(wait_secs=60)
+                    # wait_for_finish returns None when the timeout expires
+                    # before completion; refresh and continue polling.
+                    run = finished_run or await run_client.get()
                     status = run.get("status") if isinstance(run, dict) else None
 
             if status and status != "SUCCEEDED":
