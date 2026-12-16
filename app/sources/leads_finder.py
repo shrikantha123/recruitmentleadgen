@@ -95,10 +95,8 @@ class LeadsFinderSource:
         if filters.get("job_titles"): actor_input["jobTitles"] = filters["job_titles"]
         if filters.get("industry"): actor_input["industries"] = filters["industry"]
         if filters.get("seniority_level"): actor_input["seniority"] = filters["seniority_level"]
-        country = filters.get("country")
-        if country:
-            codes = {"india":"in","united states":"us","united kingdom":"gb","canada":"ca","australia":"au","germany":"de","france":"fr","netherlands":"nl","singapore":"sg","united arab emirates":"ae","saudi arabia":"sa","japan":"jp","brazil":"br","ireland":"ie","switzerland":"ch","spain":"es","italy":"it","sweden":"se","norway":"no","denmark":"dk","finland":"fi","poland":"pl","portugal":"pt","belgium":"be","new zealand":"nz","south africa":"za","nigeria":"ng","kenya":"ke","ghana":"gh","egypt":"eg","israel":"il","turkey":"tr","china":"cn","hong kong":"hk","taiwan":"tw","south korea":"kr","indonesia":"id","malaysia":"my","philippines":"ph","thailand":"th","vietnam":"vn","pakistan":"pk","bangladesh":"bd","sri lanka":"lk","mexico":"mx","argentina":"ar","chile":"cl","colombia":"co","peru":"pe","austria":"at","romania":"ro","czech republic":"cz","greece":"gr","ukraine":"ua","russia":"ru","qatar":"qa","kuwait":"kw","oman":"om","bahrain":"bh"}
-            actor_input["countries"] = [codes.get(country, country)]
+        country = (filters.get("country") or "IN").strip().lower()
+        actor_input["countries"] = [country]
         if filters.get("city"): actor_input["cities"] = filters["city"]
         minimum, maximum = self._size_bounds(filters.get("size"))
         if minimum is not None: actor_input["companySizeMin"] = minimum
