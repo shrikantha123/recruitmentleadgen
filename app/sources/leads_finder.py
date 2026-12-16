@@ -10,7 +10,7 @@ from typing import Any, Dict, List, Optional
 from apify_client import ApifyClientAsync
 
 from app.clients.apify_client import get_dataset_id, get_run_id
-from sqlalchemy import select, delete
+from sqlalchemy import String, select, delete
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.config.logging_config import get_logger
@@ -160,7 +160,7 @@ class LeadsFinderSource:
             full_name = " ".join(
                 name for name in (first_name, last_name) if name
             )
-        return {
+        mapped = {
             "full_name": full_name,
             "job_title": _get_item_field(item, "jobTitle", "title"),
             "company_name": (
@@ -196,6 +196,13 @@ class LeadsFinderSource:
             "country": loc.get("country") or _get_item_field(item, "country"),
             "raw": item,
         }
+        # The actor can return numbers (e.g. companyId) for text columns,
+        # which asyncpg rejects.
+        for column in EnrichedLead.__table__.columns:
+            value = mapped.get(column.name)
+            if isinstance(column.type, String) and value is not None:
+                mapped[column.name] = str(value)
+        return mapped
 
     def make_lead_key(self, lead: Dict[str, Any]) -> str:
         """
