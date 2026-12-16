@@ -170,7 +170,7 @@ class LeadsFinderSource:
                 item, "functionalLevel", "department"
             ),
             "email": _get_item_field(item, "email", "workEmail"),
-            "email_status": _get_item_field(item, "emailStatus"),
+            "email_status": _get_item_field(item, "emailType", "emailStatus"),
             "personal_email": _get_item_field(item, "otherEmail", "personalEmail"),
             "phone": _get_item_field(
                 item, "mobile", "phone", "phoneNumber"
