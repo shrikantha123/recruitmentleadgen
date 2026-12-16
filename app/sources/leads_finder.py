@@ -43,6 +43,9 @@ def _get_item_field(item: Dict[str, Any], *names: str) -> Any:
 
 def _is_lead_record(item: Dict[str, Any]) -> bool:
     """Reject actor status/error records that are not actual contact results."""
+    row_status = _get_item_field(item, "_status")
+    if row_status is not None and row_status != "found":
+        return False
     has_full_name = _get_item_field(item, "fullName", "name")
     has_email = _get_item_field(item, "email", "workEmail")
     has_linkedin = _get_item_field(item, "linkedin", "linkedinUrl")
@@ -60,98 +63,69 @@ class LeadsFinderSource:
     Source for finding B2B leads using the ApifyClientAsync.
     """
 
-    ACTOR_ID = "code_crafter/leads-finder"
+    ACTOR_ID = "b2bsearch/b2b-leads-finder"
     DEFAULT_FETCH_COUNT = 100
 
     def __init__(self, db, client: ApifyClientAsync):
-        """
-        Initialize the Leads Finder source.
-
-        Args:
-            db: Database session
-            client: ApifyClientAsync instance
-        """
         self.db = db
         self.client = client
 
+    @staticmethod
+    def _size_bounds(selected_sizes):
+        if not selected_sizes:
+            return None, None
+        ranges = []
+        for band in selected_sizes:
+            if band == "50000+":
+                ranges.append((50000, None))
+            else:
+                low, high = band.split("-", 1)
+                ranges.append((int(low), int(high)))
+        minimum = min(low for low, _ in ranges)
+        maximum = None if any(high is None for _, high in ranges) else max(high for _, high in ranges)
+        return minimum, maximum
+
     async def scrape(self, filters: Dict[str, Any]) -> List[Dict[str, Any]]:
-        """
-        Find B2B leads using olympus/b2b-leads-finder (independent of other sources).
+        """Run the B2B Search actor and return successful lead records."""
+        actor_input: Dict[str, Any] = {
+            "maxResults": min(int(filters.get("fetch_count") or self.DEFAULT_FETCH_COUNT), 10000),
+            "previewOnly": False,
+            "emailType": filters.get("email_type") or "any",
+            "includePhones": True,
+            "includeSocialLinks": False,
+        }
+        if filters.get("job_titles"): actor_input["jobTitles"] = filters["job_titles"]
+        if filters.get("industry"): actor_input["industries"] = filters["industry"]
+        if filters.get("seniority_level"): actor_input["seniority"] = filters["seniority_level"]
+        country = filters.get("country")
+        if country:
+            codes = {"india":"in","united states":"us","united kingdom":"gb","canada":"ca","australia":"au","germany":"de","france":"fr","netherlands":"nl","singapore":"sg","united arab emirates":"ae","saudi arabia":"sa","japan":"jp","brazil":"br","ireland":"ie","switzerland":"ch","spain":"es","italy":"it","sweden":"se","norway":"no","denmark":"dk","finland":"fi","poland":"pl","portugal":"pt","belgium":"be","new zealand":"nz","south africa":"za","nigeria":"ng","kenya":"ke","ghana":"gh","egypt":"eg","israel":"il","turkey":"tr","china":"cn","hong kong":"hk","taiwan":"tw","south korea":"kr","indonesia":"id","malaysia":"my","philippines":"ph","thailand":"th","vietnam":"vn","pakistan":"pk","bangladesh":"bd","sri lanka":"lk","mexico":"mx","argentina":"ar","chile":"cl","colombia":"co","peru":"pe","austria":"at","romania":"ro","czech republic":"cz","greece":"gr","ukraine":"ua","russia":"ru","qatar":"qa","kuwait":"kw","oman":"om","bahrain":"bh"}
+            actor_input["countries"] = [codes.get(country, country)]
+        if filters.get("city"): actor_input["cities"] = filters["city"]
+        minimum, maximum = self._size_bounds(filters.get("size"))
+        if minimum is not None: actor_input["companySizeMin"] = minimum
+        if maximum is not None: actor_input["companySizeMax"] = maximum
 
-        Args:
-            filters: Search filters (role, country, state, employee_size, industry, max_results)
-
-        Returns:
-            List of lead dictionaries with contact and company information
-        """
-        async def _scrape():
-            actor_input: Dict[str, Any] = {
-                "fetch_count": int(filters.get("fetch_count") or self.DEFAULT_FETCH_COUNT),
-                "file_name": filters.get("file_name") or "Leads",
-            }
-            field_map = {
-                "job_titles": "contact_job_title",
-                "industry": "company_industry",
-                "email_status": "email_status",
-                "size": "size",
-                "funding": "funding",
-                "seniority_level": "seniority_level",
-            }
-            for source_key, actor_key in field_map.items():
-                value = filters.get(source_key)
-                if value:
-                    actor_input[actor_key] = value
-
-            city = filters.get("city")
-            country = filters.get("country")
-            # This Actor documents Location and City as alternative filters.
-            # When a city is supplied, use city-level targeting only.
-            if city:
-                actor_input["contact_city"] = city
-            elif country:
-                actor_input["contact_location"] = [str(country).strip().lower()]
-
-            logger.info(
-                "Starting code_crafter/leads-finder with fetch_count=%s and filters=%s",
-                actor_input["fetch_count"],
-                [key for key in actor_input if key not in {"fetch_count", "file_name"}],
-            )
-            run = await self.client.actor(self.ACTOR_ID).call(
-                run_input=actor_input,
-            )
-            run_id = get_run_id(run)
-            status = run.get("status") if isinstance(run, dict) else None
-            if status in {"READY", "RUNNING"} and run_id:
-                run_client = self.client.run(run_id)
-                while status in {"READY", "RUNNING"}:
-                    finished_run = await run_client.wait_for_finish(wait_secs=60)
-                    # wait_for_finish returns None when the timeout expires
-                    # before completion; refresh and continue polling.
-                    run = finished_run or await run_client.get()
-                    status = run.get("status") if isinstance(run, dict) else None
-
-            if status and status != "SUCCEEDED":
-                raise RuntimeError(
-                    f"Leads Finder actor run {run_id} finished with status {status}"
-                )
-
-            dataset_id = get_dataset_id(run)
-            if not dataset_id:
-                raise ValueError(f"Run {run_id} has no default dataset")
-
-            items = []
-            async for item in self.client.dataset(dataset_id).iterate_items():
-                if _is_lead_record(item):
-                    items.append(item)
-                else:
-                    logger.warning(
-                        "Ignoring a Leads Finder dataset item without contact data"
-                    )
-
-            logger.info("Retrieved %s Leads Finder contacts from run %s", len(items), run_id)
-            return items
-
-        return await _scrape()  # Do not retry paid runs automatically; retries can create duplicate charges.
+        logger.info("Starting %s with maxResults=%s", self.ACTOR_ID, actor_input["maxResults"])
+        run = await self.client.actor(self.ACTOR_ID).call(run_input=actor_input)
+        run_id = get_run_id(run)
+        status = run.get("status") if isinstance(run, dict) else None
+        if status in {"READY", "RUNNING"} and run_id:
+            run_client = self.client.run(run_id)
+            while status in {"READY", "RUNNING"}:
+                finished_run = await run_client.wait_for_finish(wait_secs=60)
+                run = finished_run or await run_client.get()
+                status = run.get("status") if isinstance(run, dict) else None
+        if status and status != "SUCCEEDED":
+            raise RuntimeError(f"Leads Finder actor run {run_id} finished with status {status}")
+        dataset_id = get_dataset_id(run)
+        if not dataset_id: raise ValueError(f"Run {run_id} has no default dataset")
+        items = []
+        async for item in self.client.dataset(dataset_id).iterate_items():
+            if _is_lead_record(item): items.append(item)
+            else: logger.info("Skipping non-lead actor row (status/note/error)")
+        logger.info("Retrieved %s B2B leads from run %s", len(items), run_id)
+        return items
 
     def map_item(self, item: Dict[str, Any]) -> Dict[str, Any]:
         """
@@ -198,21 +172,21 @@ class LeadsFinderSource:
                 item, "functionalLevel", "department"
             ),
             "email": _get_item_field(item, "email", "workEmail"),
-            "email_status": _get_item_field(item, "emailStatus", "emailType"),
-            "personal_email": _get_item_field(item, "personalEmail"),
+            "email_status": _get_item_field(item, "_status", "emailType"),
+            "personal_email": (_get_item_field(item, "email") if _get_item_field(item, "emailType") == "personal" else _get_item_field(item, "personalEmail")),
             "phone": _get_item_field(
                 item, "mobileNumber", "phone", "phoneNumber"
             ),
             "linkedin_url": normalize_linkedin_url(
                 _get_item_field(item, "linkedinUrl", "linkedin")
             ),
-            "city": loc.get("city") or _get_item_field(item, "city"),
-            "state": loc.get("state") or _get_item_field(item, "state", "companyState"),
-            "country": loc.get("country") or _get_item_field(item, "country"),
-            "industry": _get_item_field(item, "industry", "companyIndustry"),
-            "employee_size": _get_item_field(item, "companySize", "size"),
+            "city": loc.get("city") or _get_item_field(item, "companyCity", "city") or (_get_item_field(item, "location") or "").split(",")[0].strip() or None,
+            "state": loc.get("state") or _get_item_field(item, "companyRegion", "state"),
+            "country": loc.get("country") or _get_item_field(item, "countryCode", "companyCountry", "country"),
+            "industry": _get_item_field(item, "companyIndustry", "industry"),
+            "employee_size": _get_item_field(item, "companySize", "companySizeRange", "size"),
             "company_total_funding": _get_item_field(
-                item, "companyTotalFundingClean", "companyTotalFunding"
+                item, "lastFundingAmountUsd", "companyTotalFunding"
             ),
             "raw": item,
         }

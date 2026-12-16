@@ -1,40 +1,23 @@
-"""Pydantic schemas for code_crafter/leads-finder actor inputs."""
+"""Pydantic schema for b2bsearch/b2b-leads-finder actor inputs."""
 
 from typing import List, Literal, Optional
 
 from pydantic import BaseModel, Field, field_validator
 
-
-EmailStatus = Literal["validated", "not_validated", "unknown"]
-CompanySize = Literal[
-    "1-10", "11-20", "21-50", "51-100", "101-200", "201-500",
-    "501-1000", "1001-2000", "2001-5000", "5001-10000",
-    "10001-20000", "20001-50000", "50000+",
-]
-FundingStage = Literal[
-    "seed", "angel", "series_a", "series_b", "series_c", "series_d",
-    "series_e", "series_f", "venture_round", "debt_financing",
-    "convertible_note", "private_equity_round", "other_round",
-]
-Seniority = Literal[
-    "founder", "owner", "c_suite", "director", "partner", "vp",
-    "head", "manager", "senior", "entry", "trainee",
-]
-
+EmailType = Literal["any", "work", "personal"]
+Seniority = Literal["cxo", "vp", "director", "manager", "founder", "other", "owner", "head", "partner", "senior", "entry", "intern"]
+CompanySize = Literal["1-10", "11-20", "21-50", "51-100", "101-200", "201-500", "501-1000", "1001-2000", "2001-5000", "5001-10000", "10001-20000", "20001-50000", "50000+"]
 
 class LeadsFinderInput(BaseModel):
-    """Validated UI filters; mapped to the actor's exact input field names."""
-
-    job_titles: Optional[List[str]] = Field(default=None, min_length=1)
+    """Validated UI filters mapped to the b2bsearch actor schema."""
+    job_titles: Optional[List[str]] = Field(default=None, max_length=10)
     country: Optional[str] = None
-    city: Optional[List[str]] = None
-    industry: Optional[List[str]] = None
-    email_status: Optional[List[EmailStatus]] = None
+    city: Optional[List[str]] = Field(default=None, max_length=10)
+    industry: Optional[List[str]] = Field(default=None, max_length=20)
+    email_type: EmailType = "any"
     size: Optional[List[CompanySize]] = None
-    funding: Optional[List[FundingStage]] = None
-    seniority_level: Optional[List[Seniority]] = None
-    fetch_count: int = Field(default=100, ge=1, le=100000)
-    file_name: str = Field(default="Leads", max_length=100)
+    seniority_level: Optional[List[Seniority]] = Field(default=None, max_length=6)
+    fetch_count: int = Field(default=100, ge=1, le=10000)
 
     @field_validator("country", mode="before")
     @classmethod
