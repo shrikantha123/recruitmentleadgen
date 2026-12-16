@@ -11,7 +11,7 @@ CompanySize = Literal["1-10", "11-20", "21-50", "51-100", "101-200", "201-500", 
 class LeadsFinderInput(BaseModel):
     """Validated UI filters mapped to the b2bsearch actor schema."""
     job_titles: Optional[List[str]] = Field(default=None, max_length=10)
-    country: Optional[str] = None
+    country: str = Field(default="IN", min_length=2, max_length=2, pattern=r"^[A-Za-z]{2}$")
     city: Optional[List[str]] = Field(default=None, max_length=10)
     industry: Optional[List[str]] = Field(default=None, max_length=20)
     email_type: EmailType = "any"
@@ -22,7 +22,17 @@ class LeadsFinderInput(BaseModel):
     @field_validator("country", mode="before")
     @classmethod
     def normalize_country(cls, value):
-        return value.strip().lower() if isinstance(value, str) and value.strip() else None
+        return value.strip().upper() if isinstance(value, str) else value
+
+    @field_validator("job_titles")
+    @classmethod
+    def validate_job_title_lengths(cls, value):
+        if value is None:
+            return value
+        for title in value:
+            if not 3 <= len(title.strip()) <= 64:
+                raise ValueError("Each job title must be between 3 and 64 characters.")
+        return [title.strip() for title in value]
 
     @field_validator("job_titles", "city", "industry", mode="before")
     @classmethod
