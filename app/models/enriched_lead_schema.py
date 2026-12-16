@@ -49,6 +49,7 @@ class EnrichedLead(Base):
     state: Mapped[Optional[str]] = mapped_column(String(128), nullable=True)
     industry: Mapped[Optional[str]] = mapped_column(String(255), nullable=True)
     employee_size: Mapped[Optional[str]] = mapped_column(String(128), nullable=True)
+    company_total_funding: Mapped[Optional[str]] = mapped_column(String(128), nullable=True)
     seniority_level: Mapped[Optional[str]] = mapped_column(String(128), nullable=True)
     functional_level: Mapped[Optional[str]] = mapped_column(String(128), nullable=True)
     personal_email: Mapped[Optional[str]] = mapped_column(String(255), nullable=True)

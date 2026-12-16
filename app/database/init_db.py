@@ -32,6 +32,7 @@ async def _upgrade_existing_schema(conn) -> None:
         "ALTER TABLE enriched_leads ADD COLUMN IF NOT EXISTS state VARCHAR(128)",
         "ALTER TABLE enriched_leads ADD COLUMN IF NOT EXISTS industry VARCHAR(255)",
         "ALTER TABLE enriched_leads ADD COLUMN IF NOT EXISTS employee_size VARCHAR(128)",
+        "ALTER TABLE enriched_leads ADD COLUMN IF NOT EXISTS company_total_funding VARCHAR(128)",
         "ALTER TABLE enriched_leads ADD COLUMN IF NOT EXISTS score INTEGER",
         "ALTER TABLE enriched_leads ADD COLUMN IF NOT EXISTS qualified BOOLEAN",
         "ALTER TABLE enriched_leads ADD COLUMN IF NOT EXISTS reject_reason VARCHAR(512)",

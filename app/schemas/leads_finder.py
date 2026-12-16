@@ -1,55 +1,51 @@
-"""
-Pydantic schemas for Leads Finder actor inputs (olympus/b2b-leads-finder).
-"""
+"""Pydantic schemas for code_crafter/leads-finder actor inputs."""
 
-from typing import List, Optional, Union
+from typing import List, Literal, Optional
+
 from pydantic import BaseModel, Field, field_validator
 
 
+EmailStatus = Literal["validated", "not_validated", "unknown"]
+CompanySize = Literal[
+    "1-10", "11-20", "21-50", "51-100", "101-200", "201-500",
+    "501-1000", "1001-2000", "2001-5000", "5001-10000",
+    "10001-20000", "20001-50000", "50000+",
+]
+FundingStage = Literal[
+    "seed", "angel", "series_a", "series_b", "series_c", "series_d",
+    "series_e", "series_f", "venture_round", "debt_financing",
+    "convertible_note", "private_equity_round", "other_round",
+]
+Seniority = Literal[
+    "founder", "owner", "c_suite", "director", "partner", "vp",
+    "head", "manager", "senior", "entry", "trainee",
+]
+
+
 class LeadsFinderInput(BaseModel):
-    """Input schema for olympus/b2b-leads-finder actor."""
+    """Validated UI filters; mapped to the actor's exact input field names."""
 
-    role: Optional[List[str]] = Field(
-        default=None,
-        description="Job titles / roles of the person"
-    )
-    country: Optional[List[str]] = Field(
-        default=None,
-        description="Country of the person"
-    )
-    state: Optional[List[str]] = Field(
-        default=None,
-        description="State of the person"
-    )
-    employee_size: Optional[Union[List[str], str]] = Field(
-        default=None,
-        description="Company employee size"
-    )
+    job_titles: Optional[List[str]] = Field(default=None, min_length=1)
+    country: Optional[str] = None
+    city: Optional[List[str]] = None
+    industry: Optional[List[str]] = None
+    email_status: Optional[List[EmailStatus]] = None
+    size: Optional[List[CompanySize]] = None
+    funding: Optional[List[FundingStage]] = None
+    seniority_level: Optional[List[Seniority]] = None
+    fetch_count: int = Field(default=100, ge=1, le=100000)
+    file_name: str = Field(default="Leads", max_length=100)
 
-    @field_validator("employee_size", mode="before")
+    @field_validator("country", mode="before")
     @classmethod
-    def normalize_employee_size(cls, v):
-        alias = {
-            "1-10": "1 - 10",
-            "11-50": "11 - 50",
-            "51-200": "51 - 200",
-            "201-500": "201 - 500",
-            "501-1000": "501 - 1000",
-            "1001-5000": "1001 - 5000",
-            "5001-10000": "5001 - 10000",
-        }
-        if isinstance(v, str):
-            v = v.strip()
-            return [alias.get(v, v)] if v else None
-        if isinstance(v, list):
-            return [alias.get(str(x).strip(), str(x).strip()) for x in v if str(x).strip()]
-        return v
-    industry: Optional[List[str]] = Field(
-        default=None,
-        description="Company industry"
-    )
-    max_results: int = Field(
-        default=100,
-        ge=1,
-        description="Maximum leads to fetch"
-    )
+    def normalize_country(cls, value):
+        return value.strip().lower() if isinstance(value, str) and value.strip() else None
+
+    @field_validator("job_titles", "city", "industry", mode="before")
+    @classmethod
+    def normalize_text_lists(cls, value):
+        if value is None:
+            return None
+        if isinstance(value, str):
+            value = value.split(",")
+        return [str(item).strip() for item in value if str(item).strip()]
