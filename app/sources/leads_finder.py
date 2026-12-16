@@ -16,7 +16,6 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.config.logging_config import get_logger
 from app.models.enriched_lead_schema import EnrichedLead
 from app.models.mindcase_founder_schema import MindcaseFounder
-from app.services.retry_helper import retry_async
 from app.services.normalizers import (
     normalize_domain,
     normalize_linkedin_url,
@@ -92,7 +91,6 @@ class LeadsFinderSource:
             }
             field_map = {
                 "job_titles": "contact_job_title",
-                "city": "contact_city",
                 "industry": "company_industry",
                 "email_status": "email_status",
                 "size": "size",
@@ -104,8 +102,13 @@ class LeadsFinderSource:
                 if value:
                     actor_input[actor_key] = value
 
+            city = filters.get("city")
             country = filters.get("country")
-            if country:
+            # This Actor documents Location and City as alternative filters.
+            # When a city is supplied, use city-level targeting only.
+            if city:
+                actor_input["contact_city"] = city
+            elif country:
                 actor_input["contact_location"] = [str(country).strip().lower()]
 
             logger.info(
@@ -115,7 +118,6 @@ class LeadsFinderSource:
             )
             run = await self.client.actor(self.ACTOR_ID).call(
                 run_input=actor_input,
-                wait_for_finish=60,
             )
             run_id = get_run_id(run)
             status = run.get("status") if isinstance(run, dict) else None
@@ -146,7 +148,7 @@ class LeadsFinderSource:
             logger.info("Retrieved %s Leads Finder contacts from run %s", len(items), run_id)
             return items
 
-        return await _scrape()  # Avoid retrying a paid actor run and creating duplicate charges.
+        return await _scrape()  # Do not retry paid runs automatically; retries can create duplicate charges.
 
     def map_item(self, item: Dict[str, Any]) -> Dict[str, Any]:
         """
