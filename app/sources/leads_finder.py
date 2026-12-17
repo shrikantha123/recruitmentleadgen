@@ -5,7 +5,7 @@ This source uses the ApifyClientAsync to find B2B contacts.
 """
 
 import logging
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, get_args
 
 from apify_client import ApifyClientAsync
 
@@ -16,6 +16,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.config.logging_config import get_logger
 from app.models.enriched_lead_schema import EnrichedLead
 from app.models.mindcase_founder_schema import MindcaseFounder
+from app.schemas.leads_finder import JobTitle
 from app.services.normalizers import (
     normalize_domain,
     normalize_linkedin_url,
@@ -63,46 +64,25 @@ class LeadsFinderSource:
     Source for finding B2B leads using the ApifyClientAsync.
     """
 
-    ACTOR_ID = "b2bsearch/b2b-leads-finder"
+    ACTOR_ID = "pipelinelabs/leads-finder-with-emails-apollo-lusha-zoominfo"
     DEFAULT_FETCH_COUNT = 100
 
     def __init__(self, db, client: ApifyClientAsync):
         self.db = db
         self.client = client
 
-    @staticmethod
-    def _size_bounds(selected_sizes):
-        if not selected_sizes:
-            return None, None
-        ranges = []
-        for band in selected_sizes:
-            if band == "50000+":
-                ranges.append((50000, None))
-            else:
-                low, high = band.split("-", 1)
-                ranges.append((int(low), int(high)))
-        minimum = min(low for low, _ in ranges)
-        maximum = None if any(high is None for _, high in ranges) else max(high for _, high in ranges)
-        return minimum, maximum
-
     async def scrape(self, filters: Dict[str, Any]) -> List[Dict[str, Any]]:
-        """Run the B2B Search actor and return successful lead records."""
+        """Run the Leads Finder actor and return successful lead records."""
         actor_input: Dict[str, Any] = {
-            "maxResults": min(int(filters.get("fetch_count") or self.DEFAULT_FETCH_COUNT), 10000),
-            "previewOnly": False,
-            "emailType": filters.get("email_type") or "any",
-                    }
-        if filters.get("job_titles"): actor_input["jobTitles"] = filters["job_titles"]
-        if filters.get("industry"): actor_input["industries"] = filters["industry"]
-        if filters.get("seniority_level"): actor_input["seniority"] = filters["seniority_level"]
-        country = (filters.get("country") or "IN").strip().lower()
-        actor_input["countries"] = [country]
-        if filters.get("city"): actor_input["cities"] = filters["city"]
-        minimum, maximum = self._size_bounds(filters.get("size"))
-        if minimum is not None: actor_input["companySizeMin"] = minimum
-        if maximum is not None: actor_input["companySizeMax"] = maximum
+            "totalResults": int(filters.get("fetch_count") or self.DEFAULT_FETCH_COUNT),
+            "personTitleIncludes": filters.get("job_titles") or list(get_args(JobTitle)),
+            "emailStatusIncludes": [filters.get("email_status") or "verified"],
+            "personLocationCountryIncludes": ["India"],
+        }
+        if filters.get("state"):
+            actor_input["personLocationStateIncludes"] = filters["state"]
 
-        logger.info("Starting %s with maxResults=%s", self.ACTOR_ID, actor_input["maxResults"])
+        logger.info("Starting %s with totalResults=%s", self.ACTOR_ID, actor_input["totalResults"])
         run = await self.client.actor(self.ACTOR_ID).call(run_input=actor_input)
         run_id = get_run_id(run)
         status = run.get("status") if isinstance(run, dict) else None
@@ -121,6 +101,9 @@ class LeadsFinderSource:
             if _is_lead_record(item): items.append(item)
             else: logger.info("Skipping non-lead actor row (status/note/error)")
         logger.info("Retrieved %s B2B leads from run %s", len(items), run_id)
+        if items:
+            # Field names only (no personal data), to check the column mapping.
+            logger.info("Lead fields returned: %s", sorted(items[0]))
         return items
 
     def map_item(self, item: Dict[str, Any]) -> Dict[str, Any]:
@@ -146,10 +129,10 @@ class LeadsFinderSource:
             )
         mapped = {
             "full_name": full_name,
-            "job_title": _get_item_field(item, "jobTitle", "title", "headline"),
+            "job_title": _get_item_field(item, "jobTitle", "title", "position", "personTitle", "headline"),
             "company_name": (
                 company.get("name")
-                or _get_item_field(item, "companyName", "organizationName")
+                or _get_item_field(item, "companyName", "organizationName", "orgName")
             ),
             "company_domain": normalize_domain(
                 company.get("website")
@@ -176,11 +159,11 @@ class LeadsFinderSource:
             "linkedin_url": normalize_linkedin_url(
                 _get_item_field(item, "profileUrl", "linkedinUrl", "linkedin")
             ),
-            "city": loc.get("city") or _get_item_field(item, "companyCity", "city") or (_get_item_field(item, "location") or "").split(",")[0].strip() or None,
-            "state": loc.get("state") or _get_item_field(item, "companyRegion", "state"),
-            "country": loc.get("country") or _get_item_field(item, "country", "companyCountry"),
-            "industry": _get_item_field(item, "companyIndustry", "industry"),
-            "employee_size": _get_item_field(item, "companySize", "companySizeRange", "size"),
+            "city": loc.get("city") or _get_item_field(item, "personCity", "city", "companyCity"),
+            "state": loc.get("state") or _get_item_field(item, "personState", "state", "companyRegion"),
+            "country": loc.get("country") or _get_item_field(item, "personCountry", "country", "companyCountry"),
+            "industry": _get_item_field(item, "companyIndustry", "orgIndustry", "industry"),
+            "employee_size": _get_item_field(item, "companySize", "companySizeRange", "orgSize", "size"),
             "company_total_funding": _get_item_field(
                 item, "lastFundingAmountUsd", "companyTotalFunding"
             ),
